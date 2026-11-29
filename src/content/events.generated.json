@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-11-28T03:43:03.251Z",
+ "generatedAt": "2026-11-29T02:48:37.930Z",
  "sources": {
   "ap": {
-   "checkedAt": "2026-11-28T03:43:03.251Z",
+   "checkedAt": "2026-11-29T02:48:37.930Z",
    "ok": true,
    "items": [
     {
@@ -96,7 +96,7 @@
    ]
   },
   "aicf": {
-   "checkedAt": "2026-11-28T03:43:03.251Z",
+   "checkedAt": "2026-11-29T02:48:37.930Z",
    "ok": true,
    "items": [
     {
@@ -982,6 +982,15 @@
      "url": "https://aicf.in/all-events/"
     },
     {
+     "name": "Sandhan International Open Fide Rapid Rating Chess Tournament 2026",
+     "code": "512275",
+     "start": "2026-12-19",
+     "end": "2026-12-20",
+     "place": "MP",
+     "brochure": "https://aicf.in/wp-content/uploads/2026/11/Sandhan-International-Open-Fide-Rapid-Rating-Chess-Tournament-Mandla-2026-1.pdf",
+     "url": "https://aicf.in/all-events/"
+    },
+    {
      "name": "1st Late Sunil Swarup Barse Memorial All India Open Fide Rapid Rating Chess Tournament",
      "code": "508734",
      "start": "2026-12-20",
@@ -1501,7 +1510,7 @@
      "start": "2027-02-09",
      "end": "2027-02-15",
      "place": "Haryana",
-     "brochure": "https://aicf.in/wp-content/uploads/2026/11/NT.pdf",
+     "brochure": "https://aicf.in/wp-content/uploads/2026/11/NT-1.pdf",
      "url": "https://aicf.in/all-events/"
     },
     {
@@ -1590,7 +1599,7 @@
    ]
   },
   "ts": {
-   "checkedAt": "2026-11-28T03:43:03.251Z",
+   "checkedAt": "2026-11-29T02:48:37.930Z",
    "ok": true,
    "items": [
     {
@@ -1696,9 +1705,24 @@
    ]
   },
   "fide": {
-   "checkedAt": "2026-11-28T03:43:03.251Z",
+   "checkedAt": "2026-11-29T02:48:37.930Z",
    "ok": true,
    "items": [
+    {
+     "name": "Salesforce FIDE World Championship Match 2026, Game 4: A battle of nerves without a breakthrough",
+     "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-4-a-battle-of-nerves-without-a-breakthrough/",
+     "published": "2026-11-28"
+    },
+    {
+     "name": "Ethan Vaz and Savitha Shri B crowned Under-20 World Champions in Caracas",
+     "url": "https://www.fide.com/ethan-vaz-and-savitha-shri-b-crowned-under-20-world-champions-in-caracas/",
+     "published": "2026-11-28"
+    },
+    {
+     "name": "Powerhouse at the FIDE World Rapid & Blitz Championships 2026: Registration deadline approaching",
+     "url": "https://www.fide.com/powerhouse-at-the-fide-world-rapid-blitz-championships-2026-registration-deadline-approaching/",
+     "published": "2026-11-28"
+    },
     {
      "name": "Agenda for FIDE Extraordinary General Assembly",
      "url": "https://www.fide.com/agenda-for-fide-extraordinary-general-assembly-december-27-2026/",
@@ -1733,21 +1757,6 @@
      "name": "Salesforce FIDE World Championship Match: A draw in the opening game",
      "url": "https://www.fide.com/salesforce-fide-world-championship-match-a-draw-in-the-opening-game/",
      "published": "2026-11-24"
-    },
-    {
-     "name": "World Junior Championship U20 Championship 2026 at midpoint: India tops the standings in both sections",
-     "url": "https://www.fide.com/world-junior-championship-u20-championship-2026-at-midpoint-india-tops-the-standings-in-both-sections/",
-     "published": "2026-11-24"
-    },
-    {
-     "name": "FIDE World Rapid & Blitz Championships 2026: Media accreditation now open",
-     "url": "https://www.fide.com/fide-world-rapid-blitz-championships-2026-media-accreditation-now-open/",
-     "published": "2026-11-23"
-    },
-    {
-     "name": "World Championship Match 2026 opens in Geneva at a historic venue",
-     "url": "https://www.fide.com/world-championship-match-2026-opens-in-geneva-at-a-historic-venue/",
-     "published": "2026-11-22"
     }
    ]
   }
