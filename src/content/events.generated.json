@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-01T10:23:46.424Z",
+ "generatedAt": "2026-12-02T17:14:49.587Z",
  "sources": {
   "ap": {
-   "checkedAt": "2026-12-01T10:23:46.424Z",
+   "checkedAt": "2026-12-02T17:14:49.587Z",
    "ok": true,
    "items": [
     {
@@ -88,7 +88,7 @@
    ]
   },
   "aicf": {
-   "checkedAt": "2026-12-01T10:23:46.424Z",
+   "checkedAt": "2026-12-02T17:14:49.587Z",
    "ok": true,
    "items": [
     {
@@ -1077,7 +1077,7 @@
      "start": "2026-12-25",
      "end": "2026-12-30",
      "place": "Dibrugarh, Assam",
-     "brochure": "https://aicf.in/wp-content/uploads/2026/09/10th-Kurukshetra-Brochure-1.pdf",
+     "brochure": "https://aicf.in/wp-content/uploads/2026/12/10th-Kurukshetra-Revised-Final.pdf",
      "url": "https://aicf.in/all-events/"
     },
     {
@@ -1438,7 +1438,7 @@
      "name": "ICC – CHESSFEE International FIDE RAPID Rating OPEN Chess Tournament 2027 – 6th Edition",
      "code": "510448",
      "start": "2027-01-31",
-     "end": "2027-07-31",
+     "end": "2027-01-31",
      "place": "Coimbatore, Tamil Nadu",
      "url": "https://aicf.in/all-events/"
     },
@@ -1641,7 +1641,7 @@
    ]
   },
   "ts": {
-   "checkedAt": "2026-12-01T10:23:46.424Z",
+   "checkedAt": "2026-12-02T17:14:49.587Z",
    "ok": true,
    "items": [
     {
@@ -1747,12 +1747,17 @@
    ]
   },
   "fide": {
-   "checkedAt": "2026-12-01T10:23:46.424Z",
+   "checkedAt": "2026-12-02T17:14:49.587Z",
    "ok": true,
    "items": [
     {
      "name": "WSTC 2026 Grand Final heads to Istanbul",
      "url": "https://www.fide.com/wstc-2026-grand-final-heads-to-istanbul/",
+     "published": "2026-12-01"
+    },
+    {
+     "name": "FIDE December 2026 rating list published",
+     "url": "https://www.fide.com/fide-december-2026-rating-list-published/",
      "published": "2026-12-01"
     },
     {
@@ -1793,11 +1798,6 @@
     {
      "name": "Agenda for FIDE Extraordinary General Assembly",
      "url": "https://www.fide.com/agenda-for-fide-extraordinary-general-assembly-december-27-2026/",
-     "published": "2026-11-27"
-    },
-    {
-     "name": "4th FIDE Council meeting 24 November, 2026: List of decisions",
-     "url": "https://www.fide.com/4th-fide-council-meeting-24-november-2026-list-of-decisions/",
      "published": "2026-11-27"
     }
    ]
