@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-02T17:14:49.587Z",
+ "generatedAt": "2026-12-03T21:20:22.538Z",
  "sources": {
   "ap": {
-   "checkedAt": "2026-12-02T17:14:49.587Z",
+   "checkedAt": "2026-12-03T21:20:22.538Z",
    "ok": true,
    "items": [
     {
@@ -88,7 +88,7 @@
    ]
   },
   "aicf": {
-   "checkedAt": "2026-12-02T17:14:49.587Z",
+   "checkedAt": "2026-12-03T21:20:22.538Z",
    "ok": true,
    "items": [
     {
@@ -98,24 +98,6 @@
      "end": "2026-10-20",
      "place": "Hyderabad",
      "brochure": "https://aicf.in/wp-content/uploads/2026/09/Under-15.pdf",
-     "url": "https://aicf.in/all-events/"
-    },
-    {
-     "name": "11th CHESSMII INTERNATIONAL BELOW 1700 FIDE RATED CHESS TOURNAMENT",
-     "code": "469820",
-     "start": "2026-10-16",
-     "end": "2026-10-18",
-     "place": "Kerala",
-     "brochure": "https://aicf.in/wp-content/uploads/2026/10/11th-CHESSMII-INTERNATIONAL-BELOW-1700-FIDE-2026.-1.pdf",
-     "url": "https://aicf.in/all-events/"
-    },
-    {
-     "name": "BKG Global School All India Open FIDE Rated Rapid Chess Tournament 2026",
-     "code": "493831",
-     "start": "2026-10-17",
-     "end": "2026-10-18",
-     "place": "Sandur, Karnataka",
-     "brochure": "https://aicf.in/wp-content/uploads/2026/09/Final-BKG-Global-School-Sandur-1-1.pdf",
      "url": "https://aicf.in/all-events/"
     },
     {
@@ -134,15 +116,6 @@
      "end": "2026-10-21",
      "place": "Coimbatore",
      "brochure": "https://aicf.in/wp-content/uploads/2026/07/Manchester-final.pdf",
-     "url": "https://aicf.in/all-events/"
-    },
-    {
-     "name": "2nd Rotaract RUAS – Children Chess Academy All India Open FIDE Rated Rapid Chess Tournament",
-     "code": "493788",
-     "start": "2026-10-18",
-     "end": "2026-10-18",
-     "place": "Bengaluru",
-     "brochure": "https://aicf.in/wp-content/uploads/2026/09/Brochure-18th-Oct-1-1-1.pdf",
      "url": "https://aicf.in/all-events/"
     },
     {
@@ -821,15 +794,6 @@
      "url": "https://aicf.in/all-events/"
     },
     {
-     "name": "Chadurangotsava All India Open Rapid Rated Tournament 2026",
-     "code": "511064",
-     "start": "2026-12-06",
-     "end": "2026-12-06",
-     "place": "Karnataka",
-     "brochure": "https://aicf.in/wp-content/uploads/2026/11/Chadurangotsava-rapid-rating-2.pdf",
-     "url": "https://aicf.in/all-events/"
-    },
-    {
      "name": "1st INTERNATIONAL RAPID RATING CHESS TOURNAMENT",
      "code": "511467",
      "start": "2026-12-06",
@@ -1216,6 +1180,15 @@
      "url": "https://aicf.in/all-events/"
     },
     {
+     "name": "1ST LAKHIMPUR CHESS CARNIVAL OPEN FIDE RATED CLASSICAL CHESS TOURNAMENT 2027",
+     "code": "514293",
+     "start": "2027-01-03",
+     "end": "2027-01-07",
+     "place": "Assam",
+     "brochure": "https://aicf.in/wp-content/uploads/2026/12/1st-Lakhimpur-Chess-Carnival-3rd-jan-to-7th-jan-2027.pdf",
+     "url": "https://aicf.in/all-events/"
+    },
+    {
      "name": "KAPIL DEV KHARE MEMORIAL FIDE RATED OPEN CLASSICAL CHESS TOURNAMENT",
      "code": "505328",
      "start": "2027-01-05",
@@ -1256,6 +1229,15 @@
      "end": "2027-01-10",
      "place": "Maharashtra",
      "brochure": "https://aicf.in/wp-content/uploads/2026/11/Shegaon-Brochure.pdf",
+     "url": "https://aicf.in/all-events/"
+    },
+    {
+     "name": "2nd Maverick International Open FIDE Rapid Rating Chess Tournament 2027",
+     "code": "512526",
+     "start": "2027-01-10",
+     "end": "2027-01-10",
+     "place": "Maharashtra",
+     "brochure": "https://aicf.in/wp-content/uploads/2026/12/2nd-Maverick-International-Open-FIDE-Rapid-Rating-Chess-Tournament-2027.pdf",
      "url": "https://aicf.in/all-events/"
     },
     {
@@ -1637,11 +1619,19 @@
      "end": "2027-07-11",
      "place": "Assam",
      "url": "https://aicf.in/all-events/"
+    },
+    {
+     "name": "Chadurangotsava All India Open Rapid Rated Tournament 2026",
+     "code": "511064",
+     "start": "2027-07-11",
+     "end": "2027-07-11",
+     "place": "Karnataka",
+     "url": "https://aicf.in/all-events/"
     }
    ]
   },
   "ts": {
-   "checkedAt": "2026-12-02T17:14:49.587Z",
+   "checkedAt": "2026-12-03T21:20:22.538Z",
    "ok": true,
    "items": [
     {
@@ -1747,9 +1737,19 @@
    ]
   },
   "fide": {
-   "checkedAt": "2026-12-02T17:14:49.587Z",
+   "checkedAt": "2026-12-03T21:20:22.538Z",
    "ok": true,
    "items": [
+    {
+     "name": "Salesforce FIDE World Championship Match 2026, Game 8: Sindarov holds his ground with a solid draw",
+     "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-8-sindarov-holds-his-ground-with-a-solid-draw/",
+     "published": "2026-12-03"
+    },
+    {
+     "name": "Salesforce FIDE World Championship Match 2026, Game 7: Gukesh recovers with a confident draw",
+     "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-7-gukesh-recovers-with-a-confident-draw/",
+     "published": "2026-12-02"
+    },
     {
      "name": "WSTC 2026 Grand Final heads to Istanbul",
      "url": "https://www.fide.com/wstc-2026-grand-final-heads-to-istanbul/",
@@ -1789,16 +1789,6 @@
      "name": "Ethan Vaz and Savitha Shri B crowned Under-20 World Champions in Caracas",
      "url": "https://www.fide.com/ethan-vaz-and-savitha-shri-b-crowned-under-20-world-champions-in-caracas/",
      "published": "2026-11-28"
-    },
-    {
-     "name": "Powerhouse at the FIDE World Rapid & Blitz Championships 2026: Registration deadline approaching",
-     "url": "https://www.fide.com/powerhouse-at-the-fide-world-rapid-blitz-championships-2026-registration-deadline-approaching/",
-     "published": "2026-11-28"
-    },
-    {
-     "name": "Agenda for FIDE Extraordinary General Assembly",
-     "url": "https://www.fide.com/agenda-for-fide-extraordinary-general-assembly-december-27-2026/",
-     "published": "2026-11-27"
     }
    ]
   }
