@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-03T21:20:22.538Z",
+ "generatedAt": "2026-12-04T10:55:05.064Z",
  "sources": {
   "ap": {
-   "checkedAt": "2026-12-03T21:20:22.538Z",
+   "checkedAt": "2026-12-04T10:55:05.064Z",
    "ok": true,
    "items": [
     {
@@ -11,6 +11,13 @@
      "url": "https://apchess.org/event-details/details/all/1810",
      "brochure": "https://apchess.org/assets/events/brochures/1791377347_9526.pdf",
      "register": "https://apchess.org/event-details/register/all/1810",
+     "completed": false
+    },
+    {
+     "name": "GANGADASARI 5 DISTRICTS OPEN CHESS TOURNAMENT Nandyal, Kurnool, Kadapa, Ananthapuram, Prakasam",
+     "start": "2026-12-27",
+     "url": "https://apchess.org/event-details/details/all/1823",
+     "register": "https://apchess.org/event-details/register/all/1823",
      "completed": false
     },
     {
@@ -88,7 +95,7 @@
    ]
   },
   "aicf": {
-   "checkedAt": "2026-12-03T21:20:22.538Z",
+   "checkedAt": "2026-12-04T10:55:05.064Z",
    "ok": true,
    "items": [
     {
@@ -1422,6 +1429,7 @@
      "start": "2027-01-31",
      "end": "2027-01-31",
      "place": "Coimbatore, Tamil Nadu",
+     "brochure": "https://aicf.in/wp-content/uploads/2026/12/31-JAN-ICC-FIDE-RAPID-TMT-COIMBATORE.pdf",
      "url": "https://aicf.in/all-events/"
     },
     {
@@ -1604,6 +1612,38 @@
      "url": "https://aicf.in/all-events/"
     },
     {
+     "name": "UNSTOPPABLE LBHM Late Bharatbai Halkude Memorial 1st International Open Grandmasters Chess Tournament Category A (2000 & Above)",
+     "code": "512641",
+     "start": "2027-05-01",
+     "end": "2027-05-08",
+     "place": "Maharashtra",
+     "url": "https://aicf.in/all-events/"
+    },
+    {
+     "name": "UNSTOPPABLE LBHM Late Bharatbai Halkude Memorial 1st International Open Grandmasters Chess Tournament Category B (Below 2000)",
+     "code": "512978",
+     "start": "2027-05-01",
+     "end": "2027-05-04",
+     "place": "Maharashtra",
+     "url": "https://aicf.in/all-events/"
+    },
+    {
+     "name": "UNSTOPPABLE LBHM Late Bharatbai Halkude Memorial 1st International Open Grandmasters Chess Tournament Category C (Below 1800)",
+     "code": "512979",
+     "start": "2027-05-05",
+     "end": "2027-05-07",
+     "place": "Maharashtra",
+     "url": "https://aicf.in/all-events/"
+    },
+    {
+     "name": "UNSTOPPABLE LBHM Late Bharatbai Halkude Memorial 1st International Open Grandmasters Chess Tournament Category D (Below 1600)",
+     "code": "512980",
+     "start": "2027-05-08",
+     "end": "2027-05-10",
+     "place": "Maharashtra",
+     "url": "https://aicf.in/all-events/"
+    },
+    {
      "name": "Summer Cup Below 1800 International Fide Rating Chess Tournament 2027",
      "code": "506146",
      "start": "2027-06-18",
@@ -1631,7 +1671,7 @@
    ]
   },
   "ts": {
-   "checkedAt": "2026-12-03T21:20:22.538Z",
+   "checkedAt": "2026-12-04T10:55:05.064Z",
    "ok": true,
    "items": [
     {
@@ -1737,9 +1777,14 @@
    ]
   },
   "fide": {
-   "checkedAt": "2026-12-03T21:20:22.538Z",
+   "checkedAt": "2026-12-04T10:55:05.064Z",
    "ok": true,
    "items": [
+    {
+     "name": "FIDE World Rapid & Blitz Championships 2026: Registration deadline extended",
+     "url": "https://www.fide.com/fide-world-rapid-blitz-championships-2026-registration-deadline-extended/",
+     "published": "2026-12-04"
+    },
     {
      "name": "Salesforce FIDE World Championship Match 2026, Game 8: Sindarov holds his ground with a solid draw",
      "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-8-sindarov-holds-his-ground-with-a-solid-draw/",
@@ -1783,11 +1828,6 @@
     {
      "name": "Salesforce FIDE World Championship Match 2026, Game 4: A battle of nerves without a breakthrough",
      "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-4-a-battle-of-nerves-without-a-breakthrough/",
-     "published": "2026-11-28"
-    },
-    {
-     "name": "Ethan Vaz and Savitha Shri B crowned Under-20 World Champions in Caracas",
-     "url": "https://www.fide.com/ethan-vaz-and-savitha-shri-b-crowned-under-20-world-champions-in-caracas/",
      "published": "2026-11-28"
     }
    ]
