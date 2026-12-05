@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-04T10:55:05.064Z",
+ "generatedAt": "2026-12-05T03:20:40.693Z",
  "sources": {
   "ap": {
-   "checkedAt": "2026-12-04T10:55:05.064Z",
+   "checkedAt": "2026-12-05T03:20:40.693Z",
    "ok": true,
    "items": [
     {
@@ -14,10 +14,32 @@
      "completed": false
     },
     {
-     "name": "GANGADASARI 5 DISTRICTS OPEN CHESS TOURNAMENT Nandyal, Kurnool, Kadapa, Ananthapuram, Prakasam",
+     "name": "SIAFURO MONTESSORI SCHOOL AP STATE OPEN CHESS TOURNAMENT 2026 (BHIMAVARAM)",
+     "start": "2026-12-20",
+     "url": "https://apchess.org/event-details/details/all/1824",
+     "register": "https://apchess.org/signin",
+     "completed": false
+    },
+    {
+     "name": "GANGADASARI 5 DISTRICTS OPEN CHESS TOURNAMENT Nandyal, Kurnool, Kadapa, Ananthapuram, Prakas",
      "start": "2026-12-27",
      "url": "https://apchess.org/event-details/details/all/1823",
      "register": "https://apchess.org/event-details/register/all/1823",
+     "completed": false
+    },
+    {
+     "name": "SASTRYBALM AP OPEN RAPID CHESS TOURNAMENT 2026 (VIJAYAWADA)",
+     "start": "2026-12-27",
+     "url": "https://apchess.org/event-details/details/all/1825",
+     "brochure": "https://apchess.org/assets/events/brochures/1796389329_3149.png",
+     "register": "https://apchess.org/signin",
+     "completed": false
+    },
+    {
+     "name": "FIRE CHESS SCHOOL AP CLASSICAL OPEN CHESS TOURNAMENT - 2027 (VIZIANAGARAM)",
+     "start": "2027-01-09",
+     "url": "https://apchess.org/event-details/details/all/1826",
+     "register": "https://apchess.org/signin",
      "completed": false
     },
     {
@@ -95,18 +117,9 @@
    ]
   },
   "aicf": {
-   "checkedAt": "2026-12-04T10:55:05.064Z",
+   "checkedAt": "2026-12-05T03:20:40.693Z",
    "ok": true,
    "items": [
-    {
-     "name": "National Under 15",
-     "code": "487696/487697",
-     "start": "2026-10-12",
-     "end": "2026-10-20",
-     "place": "Hyderabad",
-     "brochure": "https://aicf.in/wp-content/uploads/2026/09/Under-15.pdf",
-     "url": "https://aicf.in/all-events/"
-    },
     {
      "name": "KHELO CHESS INDIA 94.0 CLASSICAL FIDE RATING TOURNAMENT 2026",
      "code": "502133",
@@ -1205,6 +1218,37 @@
      "url": "https://aicf.in/all-events/"
     },
     {
+     "name": "TATA STEEL CHESS INDIA – RAPID 2027",
+     "code": "505928",
+     "start": "2027-01-07",
+     "place": "Kolkata",
+     "url": "https://aicf.in/all-events/"
+    },
+    {
+     "name": "TATA STEEL CHESS INDIA – Women RAPID 2027",
+     "code": "505929",
+     "start": "2027-01-07",
+     "end": "2027-01-08",
+     "place": "Kolkata",
+     "url": "https://aicf.in/all-events/"
+    },
+    {
+     "name": "TATA STEEL CHESS INDIA – Blitz 2027",
+     "code": "505930",
+     "start": "2027-01-09",
+     "end": "2027-01-10",
+     "place": "Kolkata",
+     "url": "https://aicf.in/all-events/"
+    },
+    {
+     "name": "TATA STEEL CHESS INDIA – Women Blitz 2027",
+     "code": "505931",
+     "start": "2027-01-09",
+     "end": "2027-01-10",
+     "place": "Kolkata",
+     "url": "https://aicf.in/all-events/"
+    },
+    {
      "name": "4th Jabalpur International Open Fide Rapid Rating Chess Tournament 2027",
      "code": "490886",
      "start": "2027-01-09",
@@ -1671,7 +1715,7 @@
    ]
   },
   "ts": {
-   "checkedAt": "2026-12-04T10:55:05.064Z",
+   "checkedAt": "2026-12-05T03:20:40.693Z",
    "ok": true,
    "items": [
     {
@@ -1777,9 +1821,24 @@
    ]
   },
   "fide": {
-   "checkedAt": "2026-12-04T10:55:05.064Z",
+   "checkedAt": "2026-12-05T03:20:40.693Z",
    "ok": true,
    "items": [
+    {
+     "name": "Salesforce FIDE World Championship Match 2026, Game 9: Roller-coaster game ends in a draw",
+     "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-9-roller-coaster-game-ends-in-a-draw/",
+     "published": "2026-12-04"
+    },
+    {
+     "name": "Statement by the FIDE Council",
+     "url": "https://www.fide.com/statement-by-the-fide-council/",
+     "published": "2026-12-04"
+    },
+    {
+     "name": "Chess on a CV wins 13 to 1 with senior managers and professionals surveyed",
+     "url": "https://www.fide.com/chess-on-a-cv-wins-13-to-1-with-senior-managers-and-professionals-surveyed/",
+     "published": "2026-12-04"
+    },
     {
      "name": "FIDE World Rapid & Blitz Championships 2026: Registration deadline extended",
      "url": "https://www.fide.com/fide-world-rapid-blitz-championships-2026-registration-deadline-extended/",
@@ -1814,21 +1873,6 @@
      "name": "FIDE Extraordinary General Assembly, 27 December 2026: Development funding and key priorities",
      "url": "https://www.fide.com/fide-extraordinary-general-assembly-27-december-2026-development-funding-and-key-priorities/",
      "published": "2026-11-30"
-    },
-    {
-     "name": "Salesforce FIDE World Championship Match 2026, Game 5: Sindarov strikes first as Gukesh blunders",
-     "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-5-sindarov-strikes-first-as-gukesh-blunders/",
-     "published": "2026-11-29"
-    },
-    {
-     "name": "Winners crowned at FIDE World Cadet Chess Championship 2026",
-     "url": "https://www.fide.com/winners-crowned-at-fide-world-cadet-chess-championship-2026/",
-     "published": "2026-11-29"
-    },
-    {
-     "name": "Salesforce FIDE World Championship Match 2026, Game 4: A battle of nerves without a breakthrough",
-     "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-4-a-battle-of-nerves-without-a-breakthrough/",
-     "published": "2026-11-28"
     }
    ]
   }
