@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-05T03:20:40.693Z",
+ "generatedAt": "2026-12-06T02:58:01.001Z",
  "sources": {
   "ap": {
-   "checkedAt": "2026-12-05T03:20:40.693Z",
+   "checkedAt": "2026-12-06T02:58:01.001Z",
    "ok": true,
    "items": [
     {
@@ -39,6 +39,7 @@
      "name": "FIRE CHESS SCHOOL AP CLASSICAL OPEN CHESS TOURNAMENT - 2027 (VIZIANAGARAM)",
      "start": "2027-01-09",
      "url": "https://apchess.org/event-details/details/all/1826",
+     "brochure": "https://apchess.org/assets/events/brochures/1796462080_7635.jpg",
      "register": "https://apchess.org/signin",
      "completed": false
     },
@@ -117,7 +118,7 @@
    ]
   },
   "aicf": {
-   "checkedAt": "2026-12-05T03:20:40.693Z",
+   "checkedAt": "2026-12-06T02:58:01.001Z",
    "ok": true,
    "items": [
     {
@@ -127,15 +128,6 @@
      "end": "2026-10-22",
      "place": "Bhopal, MP",
      "brochure": "https://aicf.in/wp-content/uploads/2026/09/KHELO-CHESS-INDIA-94.0-CLASSICAL-FIDE-RATING-2026.pdf",
-     "url": "https://aicf.in/all-events/"
-    },
-    {
-     "name": "1st Manchester City International open fide Rated Tournament :",
-     "code": "486239",
-     "start": "2026-10-17",
-     "end": "2026-10-21",
-     "place": "Coimbatore",
-     "brochure": "https://aicf.in/wp-content/uploads/2026/07/Manchester-final.pdf",
      "url": "https://aicf.in/all-events/"
     },
     {
@@ -1468,6 +1460,15 @@
      "url": "https://aicf.in/all-events/"
     },
     {
+     "name": "KINGSTON CUP 2026-27",
+     "code": "506273",
+     "start": "2027-01-30",
+     "end": "2027-01-31",
+     "place": "Dehradun",
+     "brochure": "https://aicf.in/wp-content/uploads/2026/12/KINGSTON_CUP_2026-27.pdf",
+     "url": "https://aicf.in/all-events/"
+    },
+    {
      "name": "ICC – CHESSFEE International FIDE RAPID Rating OPEN Chess Tournament 2027 – 6th Edition",
      "code": "510448",
      "start": "2027-01-31",
@@ -1715,7 +1716,7 @@
    ]
   },
   "ts": {
-   "checkedAt": "2026-12-05T03:20:40.693Z",
+   "checkedAt": "2026-12-06T02:58:01.001Z",
    "ok": true,
    "items": [
     {
@@ -1821,7 +1822,7 @@
    ]
   },
   "fide": {
-   "checkedAt": "2026-12-05T03:20:40.693Z",
+   "checkedAt": "2026-12-06T02:58:01.001Z",
    "ok": true,
    "items": [
     {
