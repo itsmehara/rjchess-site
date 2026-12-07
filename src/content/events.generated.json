@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-06T02:58:01.001Z",
+ "generatedAt": "2026-12-07T02:59:31.541Z",
  "sources": {
   "ap": {
-   "checkedAt": "2026-12-06T02:58:01.001Z",
+   "checkedAt": "2026-12-07T02:59:31.541Z",
    "ok": true,
    "items": [
     {
@@ -17,6 +17,7 @@
      "name": "SIAFURO MONTESSORI SCHOOL AP STATE OPEN CHESS TOURNAMENT 2026 (BHIMAVARAM)",
      "start": "2026-12-20",
      "url": "https://apchess.org/event-details/details/all/1824",
+     "brochure": "https://apchess.org/assets/events/brochures/1796536398_9247.jpg",
      "register": "https://apchess.org/signin",
      "completed": false
     },
@@ -24,6 +25,7 @@
      "name": "GANGADASARI 5 DISTRICTS OPEN CHESS TOURNAMENT Nandyal, Kurnool, Kadapa, Ananthapuram, Prakas",
      "start": "2026-12-27",
      "url": "https://apchess.org/event-details/details/all/1823",
+     "brochure": "https://apchess.org/assets/events/brochures/1796529509_9716.PDF",
      "register": "https://apchess.org/event-details/register/all/1823",
      "completed": false
     },
@@ -118,18 +120,9 @@
    ]
   },
   "aicf": {
-   "checkedAt": "2026-12-06T02:58:01.001Z",
+   "checkedAt": "2026-12-07T02:59:31.541Z",
    "ok": true,
    "items": [
-    {
-     "name": "KHELO CHESS INDIA 94.0 CLASSICAL FIDE RATING TOURNAMENT 2026",
-     "code": "502133",
-     "start": "2026-10-17",
-     "end": "2026-10-22",
-     "place": "Bhopal, MP",
-     "brochure": "https://aicf.in/wp-content/uploads/2026/09/KHELO-CHESS-INDIA-94.0-CLASSICAL-FIDE-RATING-2026.pdf",
-     "url": "https://aicf.in/all-events/"
-    },
     {
      "name": "All Assam Inter District Open FIDE Rating Chess Tournament 2026",
      "code": "491153",
@@ -1716,7 +1709,7 @@
    ]
   },
   "ts": {
-   "checkedAt": "2026-12-06T02:58:01.001Z",
+   "checkedAt": "2026-12-07T02:59:31.541Z",
    "ok": true,
    "items": [
     {
@@ -1822,9 +1815,14 @@
    ]
   },
   "fide": {
-   "checkedAt": "2026-12-06T02:58:01.001Z",
+   "checkedAt": "2026-12-07T02:59:31.541Z",
    "ok": true,
    "items": [
+    {
+     "name": "Salesforce FIDE World Championship Match 2026, Game 10: Gukesh misses a chance to strike back",
+     "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-10-gukesh-misses-a-chance-to-strike-back/",
+     "published": "2026-12-06"
+    },
     {
      "name": "Salesforce FIDE World Championship Match 2026, Game 9: Roller-coaster game ends in a draw",
      "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-9-roller-coaster-game-ends-in-a-draw/",
@@ -1868,11 +1866,6 @@
     {
      "name": "Salesforce FIDE World Championship Match 2026, Game 6: Sindarov strikes again with a spectacular victory",
      "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-6-sindarov-strikes-again-with-a-spectacular-victory/",
-     "published": "2026-11-30"
-    },
-    {
-     "name": "FIDE Extraordinary General Assembly, 27 December 2026: Development funding and key priorities",
-     "url": "https://www.fide.com/fide-extraordinary-general-assembly-27-december-2026-development-funding-and-key-priorities/",
      "published": "2026-11-30"
     }
    ]
