@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-08T07:25:06.302Z",
+ "generatedAt": "2026-12-09T06:25:29.484Z",
  "sources": {
   "ap": {
-   "checkedAt": "2026-12-08T07:25:06.302Z",
+   "checkedAt": "2026-12-09T06:25:29.484Z",
    "ok": true,
    "items": [
     {
@@ -120,7 +120,7 @@
    ]
   },
   "aicf": {
-   "checkedAt": "2026-12-08T07:25:06.302Z",
+   "checkedAt": "2026-12-09T06:25:29.484Z",
    "ok": true,
    "items": [
     {
@@ -1619,6 +1619,22 @@
      "url": "https://aicf.in/all-events/"
     },
     {
+     "name": "15th NATIONAL AMATEUR CHESS CHAMPIONSHIP – 2027 Open 2300",
+     "code": "515189",
+     "start": "2027-03-17",
+     "end": "2027-03-22",
+     "place": "Guwahati, Assam",
+     "url": "https://aicf.in/all-events/"
+    },
+    {
+     "name": "15th NATIONAL AMATEUR CHESS CHAMPIONSHIP – 2027 Women 2000",
+     "code": "515192",
+     "start": "2027-03-17",
+     "end": "2027-03-22",
+     "place": "Guwahati, Assam",
+     "url": "https://aicf.in/all-events/"
+    },
+    {
      "name": "SIVASAGAR OPEN 2027",
      "code": "481938",
      "start": "2027-03-23",
@@ -1728,7 +1744,7 @@
   },
   "ts": {
    "checkedAt": "2026-12-08T07:25:06.302Z",
-   "ok": true,
+   "ok": false,
    "items": [
     {
      "name": "TELANGANA STATE UNDER-19 JUNIOR CHESS CHAMPIONSHIP – 2026",
@@ -1830,12 +1846,24 @@
      "url": "https://www.chesstelangana.com/event/hyderabad-district-under-17-boys-girls-chess-championship-2026/",
      "published": "2026-05-08"
     }
-   ]
+   ],
+   "error": "fetch failed",
+   "failedAt": "2026-12-09T06:25:29.484Z"
   },
   "fide": {
-   "checkedAt": "2026-12-08T07:25:06.302Z",
+   "checkedAt": "2026-12-09T06:25:29.484Z",
    "ok": true,
    "items": [
+    {
+     "name": "Salesforce FIDE World Championship Match 2026, Game 12: Sindarov scores crucial birthday victory",
+     "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-12-sindarov-scores-crucial-birthday-victory/",
+     "published": "2026-12-08"
+    },
+    {
+     "name": "Gukesh and Sindarov commanding Staunton pieces: the modern version of a timeless classic",
+     "url": "https://www.fide.com/gukesh-and-sindarov-commanding-staunton-pieces-the-modern-version-of-a-timeless-classic/",
+     "published": "2026-12-08"
+    },
     {
      "name": "Salesforce FIDE World Championship Match 2026, Game 11: Gukesh grinds out his first win in the match",
      "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-11-gukesh-grinds-out-his-first-win-in-the-match/",
@@ -1874,16 +1902,6 @@
     {
      "name": "Statement by the FIDE Council",
      "url": "https://www.fide.com/statement-by-the-fide-council/",
-     "published": "2026-12-04"
-    },
-    {
-     "name": "Chess on a CV wins 13 to 1 with senior managers and professionals surveyed",
-     "url": "https://www.fide.com/chess-on-a-cv-wins-13-to-1-with-senior-managers-and-professionals-surveyed/",
-     "published": "2026-12-04"
-    },
-    {
-     "name": "FIDE World Rapid & Blitz Championships 2026: Registration deadline extended",
-     "url": "https://www.fide.com/fide-world-rapid-blitz-championships-2026-registration-deadline-extended/",
      "published": "2026-12-04"
     }
    ]
