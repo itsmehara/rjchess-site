@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-09T06:25:29.484Z",
+ "generatedAt": "2026-12-10T10:09:31.438Z",
  "sources": {
   "ap": {
    "checkedAt": "2026-12-09T06:25:29.484Z",
-   "ok": true,
+   "ok": false,
    "items": [
     {
      "name": "VYBEN INTERNATIONAL OPEN FIDE RATING CHESS TOURNAMENT 2026",
@@ -117,107 +117,14 @@
      "url": "https://apchess.org/event-details/details/all/1794",
      "completed": true
     }
-   ]
+   ],
+   "error": "fetch failed",
+   "failedAt": "2026-12-10T10:09:31.438Z"
   },
   "aicf": {
-   "checkedAt": "2026-12-09T06:25:29.484Z",
+   "checkedAt": "2026-12-10T10:09:31.438Z",
    "ok": true,
    "items": [
-    {
-     "name": "All Assam Inter District Open FIDE Rating Chess Tournament 2026",
-     "code": "491153",
-     "start": "2026-10-21",
-     "end": "2026-10-25",
-     "place": "Guwahati, Assam",
-     "url": "https://aicf.in/all-events/"
-    },
-    {
-     "name": "2nd Suseema Trophy All India Open FIDE Rated Classical Chess Tournament 2026",
-     "code": "497418",
-     "start": "2026-10-22",
-     "end": "2026-10-25",
-     "place": "Ambikapur, Chhattisgarh",
-     "brochure": "https://aicf.in/wp-content/uploads/2026/09/2nd-Suseema-Trophy-2026-Brochure.pdf",
-     "url": "https://aicf.in/all-events/"
-    },
-    {
-     "name": "AICFB National Team Chess Championship for the Visually Challenged, 2026",
-     "code": "502255",
-     "start": "2026-10-23",
-     "end": "2026-10-25",
-     "place": "Gujarat",
-     "url": "https://aicf.in/all-events/"
-    },
-    {
-     "name": "1st Rajesh Pilot Memorial Open FIDE Rated Rapid Chess Tournament 2026",
-     "code": "502618",
-     "start": "2026-10-24",
-     "end": "2026-10-25",
-     "place": "Chandigarh",
-     "brochure": "https://aicf.in/wp-content/uploads/2026/10/1st-Rajesh-Pilot-Memorial-Open-FIDE-Rated-Rapid-Chess-Tournament-2026-BROCHURE.pdf",
-     "url": "https://aicf.in/all-events/"
-    },
-    {
-     "name": "1st Lions Club of Belgaum & Leo Club of Belgaum All India Open FIDE Rating rapid chess tournament",
-     "code": "487839",
-     "start": "2026-10-24",
-     "end": "2026-10-25",
-     "place": "Belagavi, Karnataka",
-     "brochure": "https://aicf.in/wp-content/uploads/2026/07/lions-1_compressed.pdf",
-     "url": "https://aicf.in/all-events/"
-    },
-    {
-     "name": "Dasara Cup – Shimoga District Chess Association in association with Nalanda Chess Academy All India Open FIDE Rated Rapid Chess Tournament 2026",
-     "code": "493830",
-     "start": "2026-10-24",
-     "end": "2026-10-25",
-     "place": "Shivamogga, Karnataka",
-     "url": "https://aicf.in/all-events/"
-    },
-    {
-     "name": "All Assam Inter District Open Blitz FIDE Rating Chess Tournament 2026",
-     "code": "491156",
-     "start": "2026-10-25",
-     "end": "2026-10-25",
-     "place": "Guwahati, Assam",
-     "url": "https://aicf.in/all-events/"
-    },
-    {
-     "name": "1st Lions Club of Belgaum & Leo Club of Belgaum all India Open fIDE Rating Blitz Chess Tournament",
-     "code": "487840",
-     "start": "2026-10-25",
-     "end": "2026-10-25",
-     "place": "Belagavi, Karnataka",
-     "brochure": "https://aicf.in/wp-content/uploads/2026/07/lions-1_compressed.pdf",
-     "url": "https://aicf.in/all-events/"
-    },
-    {
-     "name": ". Sooriya Chess Academy – 1st International FIDE Rated RAPID Chess Tournament",
-     "code": "489378",
-     "start": "2026-10-25",
-     "end": "2026-10-25",
-     "place": "Tamil Nadu",
-     "brochure": "https://aicf.in/wp-content/uploads/2026/10/REF-12.CHE_.26-27-Updated.pdf",
-     "url": "https://aicf.in/all-events/"
-    },
-    {
-     "name": "Masters Chess Academy, Kanyakumari 2nd International FIDE Rated Rapid Chess Tournament 2026",
-     "code": "503302",
-     "start": "2026-10-25",
-     "end": "2026-10-25",
-     "place": "Tamil Nadu",
-     "brochure": "https://aicf.in/wp-content/uploads/2026/10/Prospectus-503302TNR2026.pdf",
-     "url": "https://aicf.in/all-events/"
-    },
-    {
-     "name": "SBI GIC presents 2nd FIDE Rated Open Rapid Chess Tournament",
-     "code": "505736",
-     "start": "2026-10-25",
-     "end": "2026-10-25",
-     "place": "UP",
-     "brochure": "https://aicf.in/wp-content/uploads/2026/10/IIT-Tournament-Brochure-Kanpur-25-Oct-2026.pdf",
-     "url": "https://aicf.in/all-events/"
-    },
     {
      "name": "9th N L Pandiyar Memorial International Open Fide Rating Chess Tournament 2026",
      "code": "485005",
@@ -1401,20 +1308,20 @@
      "url": "https://aicf.in/all-events/"
     },
     {
+     "name": "AICF’s Smart Girls Project All India Open FIDE Rated Chess Tournament 2027",
+     "code": "499276",
+     "start": "2027-01-23",
+     "end": "2027-01-26",
+     "place": "Assam",
+     "url": "https://aicf.in/all-events/"
+    },
+    {
      "name": "The Heritage School Chaturanga Blitz Rating 2027",
      "code": "511500",
      "start": "2027-01-24",
      "end": "2027-01-24",
      "place": "West Bengal",
      "brochure": "https://aicf.in/wp-content/uploads/2026/11/Chess-brochure-2.pdf",
-     "url": "https://aicf.in/all-events/"
-    },
-    {
-     "name": "3rd DNC Memorial FIDE Rapid Rating Open chess tournament Dharmapuri 2027",
-     "code": "506124",
-     "start": "2027-01-24",
-     "end": "2027-01-24",
-     "place": "Tamil Nadu",
      "url": "https://aicf.in/all-events/"
     },
     {
@@ -1441,6 +1348,15 @@
      "end": "2027-01-28",
      "place": "Delhi",
      "brochure": "https://aicf.in/wp-content/uploads/2026/11/Venue-Updtaed-Regulations-Delhi-Open-2027.pdf",
+     "url": "https://aicf.in/all-events/"
+    },
+    {
+     "name": "3rd DNC Memorial FIDE Rapid Rating Open chess tournament Dharmapuri 2027",
+     "code": "506124",
+     "start": "2027-01-26",
+     "end": "2027-01-26",
+     "place": "Tamil Nadu",
+     "brochure": "https://aicf.in/wp-content/uploads/2026/12/3rd-DNC-Memorial-Rapid-Rating-26-01-2027-1.pdf",
      "url": "https://aicf.in/all-events/"
     },
     {
@@ -1602,6 +1518,22 @@
      "url": "https://aicf.in/all-events/"
     },
     {
+     "name": "National Rapid Chess Championship 27",
+     "code": "515386",
+     "start": "2027-02-19",
+     "end": "2027-02-20",
+     "place": "Tamil Nadu",
+     "url": "https://aicf.in/all-events/"
+    },
+    {
+     "name": "National Blitz Chess Championship 2027",
+     "code": "515387",
+     "start": "2027-02-21",
+     "end": "2027-02-21",
+     "place": "Tamil Nadu",
+     "url": "https://aicf.in/all-events/"
+    },
+    {
      "name": "DRAGON CHESS ACADEMY 2ND INTERNATIONAL BELOW 1700 FIDE CHESS TOURNAMENT",
      "code": "503298",
      "start": "2027-02-26",
@@ -1743,8 +1675,8 @@
    ]
   },
   "ts": {
-   "checkedAt": "2026-12-08T07:25:06.302Z",
-   "ok": false,
+   "checkedAt": "2026-12-10T10:09:31.438Z",
+   "ok": true,
    "items": [
     {
      "name": "TELANGANA STATE UNDER-19 JUNIOR CHESS CHAMPIONSHIP – 2026",
@@ -1846,14 +1778,17 @@
      "url": "https://www.chesstelangana.com/event/hyderabad-district-under-17-boys-girls-chess-championship-2026/",
      "published": "2026-05-08"
     }
-   ],
-   "error": "fetch failed",
-   "failedAt": "2026-12-09T06:25:29.484Z"
+   ]
   },
   "fide": {
-   "checkedAt": "2026-12-09T06:25:29.484Z",
+   "checkedAt": "2026-12-10T10:09:31.438Z",
    "ok": true,
    "items": [
+    {
+     "name": "FIDE EDU 2026: A year of growth, inspiration, and global connection in chess education",
+     "url": "https://www.fide.com/fide-edu-2026-a-year-of-growth-inspiration-and-global-connection-in-chess-education/",
+     "published": "2026-12-09"
+    },
     {
      "name": "Salesforce FIDE World Championship Match 2026, Game 12: Sindarov scores crucial birthday victory",
      "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-12-sindarov-scores-crucial-birthday-victory/",
@@ -1897,11 +1832,6 @@
     {
      "name": "Salesforce FIDE World Championship Match 2026, Game 9: Roller-coaster game ends in a draw",
      "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-9-roller-coaster-game-ends-in-a-draw/",
-     "published": "2026-12-04"
-    },
-    {
-     "name": "Statement by the FIDE Council",
-     "url": "https://www.fide.com/statement-by-the-fide-council/",
      "published": "2026-12-04"
     }
    ]
