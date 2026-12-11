@@ -1,18 +1,10 @@
 {
- "generatedAt": "2026-12-10T10:09:31.438Z",
+ "generatedAt": "2026-12-11T11:23:32.751Z",
  "sources": {
   "ap": {
-   "checkedAt": "2026-12-09T06:25:29.484Z",
-   "ok": false,
+   "checkedAt": "2026-12-11T11:23:32.751Z",
+   "ok": true,
    "items": [
-    {
-     "name": "VYBEN INTERNATIONAL OPEN FIDE RATING CHESS TOURNAMENT 2026",
-     "start": "2026-12-10",
-     "url": "https://apchess.org/event-details/details/all/1810",
-     "brochure": "https://apchess.org/assets/events/brochures/1791377347_9526.pdf",
-     "register": "https://apchess.org/event-details/register/all/1810",
-     "completed": false
-    },
     {
      "name": "SIAFURO MONTESSORI SCHOOL AP STATE OPEN CHESS TOURNAMENT 2026 (BHIMAVARAM)",
      "start": "2026-12-20",
@@ -22,10 +14,10 @@
      "completed": false
     },
     {
-     "name": "GANGADASARI 5 DISTRICTS OPEN CHESS TOURNAMENT Nandyal, Kurnool, Kadapa, Ananthapuram, Prakas",
-     "start": "2026-12-27",
+     "name": "GANGADASARI AP STATE OPEN CHESS TOURNAMENT -2026 ( NANDYA)L",
+     "start": "2026-12-26",
      "url": "https://apchess.org/event-details/details/all/1823",
-     "brochure": "https://apchess.org/assets/events/brochures/1796529509_9716.PDF",
+     "brochure": "https://apchess.org/assets/events/brochures/1796960318_4804.pdf",
      "register": "https://apchess.org/event-details/register/all/1823",
      "completed": false
     },
@@ -117,12 +109,10 @@
      "url": "https://apchess.org/event-details/details/all/1794",
      "completed": true
     }
-   ],
-   "error": "fetch failed",
-   "failedAt": "2026-12-10T10:09:31.438Z"
+   ]
   },
   "aicf": {
-   "checkedAt": "2026-12-10T10:09:31.438Z",
+   "checkedAt": "2026-12-11T11:23:32.751Z",
    "ok": true,
    "items": [
     {
@@ -132,14 +122,6 @@
      "end": "2026-10-29",
      "place": "Udaipur, Rajasthan",
      "brochure": "https://aicf.in/wp-content/uploads/2026/06/16.06.2026-Final-9th-NL-Pandiyar-Lakecity-Open-25-28-Oct-2026-Final.pdf",
-     "url": "https://aicf.in/all-events/"
-    },
-    {
-     "name": "3rd SF International Rapid Rating Chess Tournament 2026",
-     "code": "490157",
-     "start": "2026-10-26",
-     "end": "2026-10-26",
-     "place": "Assam",
      "url": "https://aicf.in/all-events/"
     },
     {
@@ -1106,7 +1088,7 @@
      "start": "2027-01-03",
      "end": "2027-01-07",
      "place": "Assam",
-     "brochure": "https://aicf.in/wp-content/uploads/2026/12/1st-Lakhimpur-Chess-Carnival-3rd-jan-to-7th-jan-2027.pdf",
+     "brochure": "https://aicf.in/wp-content/uploads/2026/12/1st-Lakhimpur-Chess-Carnival-Final-Update-_20261209_124644_0000.pdf",
      "url": "https://aicf.in/all-events/"
     },
     {
@@ -1676,7 +1658,7 @@
   },
   "ts": {
    "checkedAt": "2026-12-10T10:09:31.438Z",
-   "ok": true,
+   "ok": false,
    "items": [
     {
      "name": "TELANGANA STATE UNDER-19 JUNIOR CHESS CHAMPIONSHIP – 2026",
@@ -1778,12 +1760,44 @@
      "url": "https://www.chesstelangana.com/event/hyderabad-district-under-17-boys-girls-chess-championship-2026/",
      "published": "2026-05-08"
     }
-   ]
+   ],
+   "error": "fetch failed",
+   "failedAt": "2026-12-11T11:23:32.751Z"
   },
   "fide": {
-   "checkedAt": "2026-12-10T10:09:31.438Z",
+   "checkedAt": "2026-12-11T11:23:32.751Z",
    "ok": true,
    "items": [
+    {
+     "name": "Statement by the FIDE Council",
+     "url": "https://www.fide.com/statement-by-the-fide-council-2/",
+     "published": "2026-12-11"
+    },
+    {
+     "name": "Javokhir Sindarov is the new World Champion",
+     "url": "https://www.fide.com/javokhir-sindarov-is-the-new-world-champion/",
+     "published": "2026-12-10"
+    },
+    {
+     "name": "FIDE World U7-17 Rapid and Blitz Championships underway in Egypt",
+     "url": "https://www.fide.com/fide-world-u7-17-rapid-and-blitz-championships-underway-in-egypt/",
+     "published": "2026-12-10"
+    },
+    {
+     "name": "Indian National Championship 2026: Abhijeet Gupta and Rakshitta Ravi win titles",
+     "url": "https://www.fide.com/indian-national-championship-2026-abhijeet-gupta-and-rakshitta-ravi-win-titles/",
+     "published": "2026-12-10"
+    },
+    {
+     "name": "Ticket sales for the FIDE World Rapid & Blitz Championships now open",
+     "url": "https://www.fide.com/ticket-sales-for-the-fide-world-rapid-blitz-championships-now-open/",
+     "published": "2026-12-10"
+    },
+    {
+     "name": "Perfect score in Fujairah: Danila Pavlov wins WFCC Grand Prix Final",
+     "url": "https://www.fide.com/perfect-score-in-fujairah-danila-pavlov-wins-wfcc-grand-prix-final/",
+     "published": "2026-12-10"
+    },
     {
      "name": "FIDE EDU 2026: A year of growth, inspiration, and global connection in chess education",
      "url": "https://www.fide.com/fide-edu-2026-a-year-of-growth-inspiration-and-global-connection-in-chess-education/",
@@ -1803,36 +1817,6 @@
      "name": "Salesforce FIDE World Championship Match 2026, Game 11: Gukesh grinds out his first win in the match",
      "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-11-gukesh-grinds-out-his-first-win-in-the-match/",
      "published": "2026-12-07"
-    },
-    {
-     "name": "FIDE announces the composition of its non-elected Commissions and Committees",
-     "url": "https://www.fide.com/fide-announces-the-composition-of-its-non-elected-commissions-and-committees/",
-     "published": "2026-12-07"
-    },
-    {
-     "name": "Freestyle Chess targets November/December 2027 for Open and Women’s World Championships",
-     "url": "https://www.fide.com/freestyle-chess-targets-november-december-2027-for-open-and-womens-world-championships/",
-     "published": "2026-12-07"
-    },
-    {
-     "name": "FIDE Infinite Chess unveils Advanced Handbook for autism education",
-     "url": "https://www.fide.com/fide-infinite-chess-unveils-advanced-handbook-for-autism-education/",
-     "published": "2026-12-07"
-    },
-    {
-     "name": "Denis Lazavik wins European Rapid Championship 2026",
-     "url": "https://www.fide.com/denis-lazavik-wins-european-rapid-championship-2026/",
-     "published": "2026-12-07"
-    },
-    {
-     "name": "Salesforce FIDE World Championship Match 2026, Game 10: Gukesh misses a chance to strike back",
-     "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-10-gukesh-misses-a-chance-to-strike-back/",
-     "published": "2026-12-06"
-    },
-    {
-     "name": "Salesforce FIDE World Championship Match 2026, Game 9: Roller-coaster game ends in a draw",
-     "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-9-roller-coaster-game-ends-in-a-draw/",
-     "published": "2026-12-04"
     }
    ]
   }
