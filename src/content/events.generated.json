@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-11T11:23:32.751Z",
+ "generatedAt": "2026-12-12T11:43:18.685Z",
  "sources": {
   "ap": {
-   "checkedAt": "2026-12-11T11:23:32.751Z",
+   "checkedAt": "2026-12-12T11:43:18.685Z",
    "ok": true,
    "items": [
     {
@@ -112,7 +112,7 @@
    ]
   },
   "aicf": {
-   "checkedAt": "2026-12-11T11:23:32.751Z",
+   "checkedAt": "2026-12-12T11:43:18.685Z",
    "ok": true,
    "items": [
     {
@@ -1657,8 +1657,8 @@
    ]
   },
   "ts": {
-   "checkedAt": "2026-12-10T10:09:31.438Z",
-   "ok": false,
+   "checkedAt": "2026-12-12T11:43:18.685Z",
+   "ok": true,
    "items": [
     {
      "name": "TELANGANA STATE UNDER-19 JUNIOR CHESS CHAMPIONSHIP – 2026",
@@ -1760,14 +1760,22 @@
      "url": "https://www.chesstelangana.com/event/hyderabad-district-under-17-boys-girls-chess-championship-2026/",
      "published": "2026-05-08"
     }
-   ],
-   "error": "fetch failed",
-   "failedAt": "2026-12-11T11:23:32.751Z"
+   ]
   },
   "fide": {
-   "checkedAt": "2026-12-11T11:23:32.751Z",
+   "checkedAt": "2026-12-12T11:43:18.685Z",
    "ok": true,
    "items": [
+    {
+     "name": "Javokhir Sindarov: “I just want to play chess and love the game”",
+     "url": "https://www.fide.com/javokhir-sindarov-i-just-want-to-play-chess-and-love-the-game/",
+     "published": "2026-12-12"
+    },
+    {
+     "name": "Faustino Oro becomes the youngest Argentine Chess Champion in history",
+     "url": "https://www.fide.com/faustino-oro-becomes-the-youngest-argentine-chess-champion-in-history/",
+     "published": "2026-12-11"
+    },
     {
      "name": "Statement by the FIDE Council",
      "url": "https://www.fide.com/statement-by-the-fide-council-2/",
@@ -1807,16 +1815,6 @@
      "name": "Salesforce FIDE World Championship Match 2026, Game 12: Sindarov scores crucial birthday victory",
      "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-12-sindarov-scores-crucial-birthday-victory/",
      "published": "2026-12-08"
-    },
-    {
-     "name": "Gukesh and Sindarov commanding Staunton pieces: the modern version of a timeless classic",
-     "url": "https://www.fide.com/gukesh-and-sindarov-commanding-staunton-pieces-the-modern-version-of-a-timeless-classic/",
-     "published": "2026-12-08"
-    },
-    {
-     "name": "Salesforce FIDE World Championship Match 2026, Game 11: Gukesh grinds out his first win in the match",
-     "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-11-gukesh-grinds-out-his-first-win-in-the-match/",
-     "published": "2026-12-07"
     }
    ]
   }
