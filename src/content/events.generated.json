@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-12T11:43:18.685Z",
+ "generatedAt": "2026-12-13T09:26:10.731Z",
  "sources": {
   "ap": {
    "checkedAt": "2026-12-12T11:43:18.685Z",
-   "ok": true,
+   "ok": false,
    "items": [
     {
      "name": "SIAFURO MONTESSORI SCHOOL AP STATE OPEN CHESS TOURNAMENT 2026 (BHIMAVARAM)",
@@ -109,11 +109,13 @@
      "url": "https://apchess.org/event-details/details/all/1794",
      "completed": true
     }
-   ]
+   ],
+   "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+   "failedAt": "2026-12-13T09:26:10.731Z"
   },
   "aicf": {
    "checkedAt": "2026-12-12T11:43:18.685Z",
-   "ok": true,
+   "ok": false,
    "items": [
     {
      "name": "9th N L Pandiyar Memorial International Open Fide Rating Chess Tournament 2026",
@@ -1654,10 +1656,12 @@
      "place": "Karnataka",
      "url": "https://aicf.in/all-events/"
     }
-   ]
+   ],
+   "error": "fetch failed",
+   "failedAt": "2026-12-13T09:26:10.731Z"
   },
   "ts": {
-   "checkedAt": "2026-12-12T11:43:18.685Z",
+   "checkedAt": "2026-12-13T09:26:10.731Z",
    "ok": true,
    "items": [
     {
@@ -1763,9 +1767,24 @@
    ]
   },
   "fide": {
-   "checkedAt": "2026-12-12T11:43:18.685Z",
+   "checkedAt": "2026-12-13T09:26:10.731Z",
    "ok": true,
    "items": [
+    {
+     "name": "Salesforce FIDE World Championship Match 2026: A new chapter in chess history closes under the sign of science",
+     "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-a-new-chapter-in-chess-history-closes-under-the-sign-of-science/",
+     "published": "2026-12-12"
+    },
+    {
+     "name": "Gukesh opens up about life beyond the World Championship",
+     "url": "https://www.fide.com/gukesh-opens-up-about-life-beyond-the-world-championship/",
+     "published": "2026-12-12"
+    },
+    {
+     "name": "FIDE Extraordinary General Assembly 2026: List of Member Federations having right to vote",
+     "url": "https://www.fide.com/fide-extraordinary-general-assembly-2026-list-of-member-federations-having-right-to-vote/",
+     "published": "2026-12-12"
+    },
     {
      "name": "Javokhir Sindarov: “I just want to play chess and love the game”",
      "url": "https://www.fide.com/javokhir-sindarov-i-just-want-to-play-chess-and-love-the-game/",
@@ -1800,21 +1819,6 @@
      "name": "Ticket sales for the FIDE World Rapid & Blitz Championships now open",
      "url": "https://www.fide.com/ticket-sales-for-the-fide-world-rapid-blitz-championships-now-open/",
      "published": "2026-12-10"
-    },
-    {
-     "name": "Perfect score in Fujairah: Danila Pavlov wins WFCC Grand Prix Final",
-     "url": "https://www.fide.com/perfect-score-in-fujairah-danila-pavlov-wins-wfcc-grand-prix-final/",
-     "published": "2026-12-10"
-    },
-    {
-     "name": "FIDE EDU 2026: A year of growth, inspiration, and global connection in chess education",
-     "url": "https://www.fide.com/fide-edu-2026-a-year-of-growth-inspiration-and-global-connection-in-chess-education/",
-     "published": "2026-12-09"
-    },
-    {
-     "name": "Salesforce FIDE World Championship Match 2026, Game 12: Sindarov scores crucial birthday victory",
-     "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-12-sindarov-scores-crucial-birthday-victory/",
-     "published": "2026-12-08"
     }
    ]
   }
