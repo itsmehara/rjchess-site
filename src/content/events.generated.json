@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T09:26:10.731Z",
+ "generatedAt": "2026-12-14T09:50:54.171Z",
  "sources": {
   "ap": {
    "checkedAt": "2026-12-12T11:43:18.685Z",
@@ -110,22 +110,13 @@
      "completed": true
     }
    ],
-   "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-   "failedAt": "2026-12-13T09:26:10.731Z"
+   "error": "fetch failed",
+   "failedAt": "2026-12-14T09:50:54.171Z"
   },
   "aicf": {
-   "checkedAt": "2026-12-12T11:43:18.685Z",
-   "ok": false,
+   "checkedAt": "2026-12-14T09:50:54.171Z",
+   "ok": true,
    "items": [
-    {
-     "name": "9th N L Pandiyar Memorial International Open Fide Rating Chess Tournament 2026",
-     "code": "485005",
-     "start": "2026-10-25",
-     "end": "2026-10-29",
-     "place": "Udaipur, Rajasthan",
-     "brochure": "https://aicf.in/wp-content/uploads/2026/06/16.06.2026-Final-9th-NL-Pandiyar-Lakecity-Open-25-28-Oct-2026-Final.pdf",
-     "url": "https://aicf.in/all-events/"
-    },
     {
      "name": "Chessinfo & Golden Knights Chess Academy – 1st International FIDE Rating Open Chess Tournament 2026",
      "code": "494154",
@@ -1248,6 +1239,15 @@
      "url": "https://aicf.in/all-events/"
     },
     {
+     "name": "4th G H Raisoni Memorial Amravati International FIDE Rapid Rating Chess Tournament",
+     "code": "512595",
+     "start": "2027-01-17",
+     "end": "2027-01-17",
+     "place": "Maharashtra",
+     "brochure": "https://aicf.in/wp-content/uploads/2026/12/4th-G-H-Raisoni-Memorial-Amravati-International-FIDE-Rapid-Rating-Chess-Tournament-2026-2.pdf",
+     "url": "https://aicf.in/all-events/"
+    },
+    {
      "name": "FIDE Rated Chess Tournament",
      "code": "496728",
      "start": "2027-01-17",
@@ -1656,12 +1656,10 @@
      "place": "Karnataka",
      "url": "https://aicf.in/all-events/"
     }
-   ],
-   "error": "fetch failed",
-   "failedAt": "2026-12-13T09:26:10.731Z"
+   ]
   },
   "ts": {
-   "checkedAt": "2026-12-13T09:26:10.731Z",
+   "checkedAt": "2026-12-14T09:50:54.171Z",
    "ok": true,
    "items": [
     {
@@ -1767,9 +1765,19 @@
    ]
   },
   "fide": {
-   "checkedAt": "2026-12-13T09:26:10.731Z",
+   "checkedAt": "2026-12-14T09:50:54.171Z",
    "ok": true,
    "items": [
+    {
+     "name": "Lorenzo Lodici and Olga Zimina claim 2026 Italian Chess Championship titles",
+     "url": "https://www.fide.com/lorenzo-lodici-and-olga-zimina-claim-2026-italian-chess-championship-titles/",
+     "published": "2026-12-13"
+    },
+    {
+     "name": "Uzbekistan and Kazakhstan dominate FIDE World U7-17 Rapid Championship",
+     "url": "https://www.fide.com/uzbekistan-and-kazakhstan-dominate-fide-world-u7-17-rapid-championship/",
+     "published": "2026-12-13"
+    },
     {
      "name": "Salesforce FIDE World Championship Match 2026: A new chapter in chess history closes under the sign of science",
      "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-a-new-chapter-in-chess-history-closes-under-the-sign-of-science/",
@@ -1808,16 +1816,6 @@
     {
      "name": "FIDE World U7-17 Rapid and Blitz Championships underway in Egypt",
      "url": "https://www.fide.com/fide-world-u7-17-rapid-and-blitz-championships-underway-in-egypt/",
-     "published": "2026-12-10"
-    },
-    {
-     "name": "Indian National Championship 2026: Abhijeet Gupta and Rakshitta Ravi win titles",
-     "url": "https://www.fide.com/indian-national-championship-2026-abhijeet-gupta-and-rakshitta-ravi-win-titles/",
-     "published": "2026-12-10"
-    },
-    {
-     "name": "Ticket sales for the FIDE World Rapid & Blitz Championships now open",
-     "url": "https://www.fide.com/ticket-sales-for-the-fide-world-rapid-blitz-championships-now-open/",
      "published": "2026-12-10"
     }
    ]
