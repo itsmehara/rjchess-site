@@ -1,20 +1,20 @@
 {
- "generatedAt": "2026-12-14T09:50:54.171Z",
+ "generatedAt": "2026-12-15T15:55:35.243Z",
  "sources": {
   "ap": {
-   "checkedAt": "2026-12-12T11:43:18.685Z",
-   "ok": false,
+   "checkedAt": "2026-12-15T15:55:35.243Z",
+   "ok": true,
    "items": [
     {
      "name": "SIAFURO MONTESSORI SCHOOL AP STATE OPEN CHESS TOURNAMENT 2026 (BHIMAVARAM)",
      "start": "2026-12-20",
      "url": "https://apchess.org/event-details/details/all/1824",
-     "brochure": "https://apchess.org/assets/events/brochures/1796536398_9247.jpg",
+     "brochure": "https://apchess.org/assets/events/brochures/1797323051_9753.PDF",
      "register": "https://apchess.org/signin",
      "completed": false
     },
     {
-     "name": "GANGADASARI AP STATE OPEN CHESS TOURNAMENT -2026 ( NANDYA)L",
+     "name": "GANGADASARI AP STATE OPEN CHESS TOURNAMENT -2026 ( NANDYAL)",
      "start": "2026-12-26",
      "url": "https://apchess.org/event-details/details/all/1823",
      "brochure": "https://apchess.org/assets/events/brochures/1796960318_4804.pdf",
@@ -25,7 +25,7 @@
      "name": "SASTRYBALM AP OPEN RAPID CHESS TOURNAMENT 2026 (VIJAYAWADA)",
      "start": "2026-12-27",
      "url": "https://apchess.org/event-details/details/all/1825",
-     "brochure": "https://apchess.org/assets/events/brochures/1796389329_3149.png",
+     "brochure": "https://apchess.org/assets/events/brochures/1797171290_5692.PDF",
      "register": "https://apchess.org/signin",
      "completed": false
     },
@@ -109,12 +109,10 @@
      "url": "https://apchess.org/event-details/details/all/1794",
      "completed": true
     }
-   ],
-   "error": "fetch failed",
-   "failedAt": "2026-12-14T09:50:54.171Z"
+   ]
   },
   "aicf": {
-   "checkedAt": "2026-12-14T09:50:54.171Z",
+   "checkedAt": "2026-12-15T15:55:35.243Z",
    "ok": true,
    "items": [
     {
@@ -1659,7 +1657,7 @@
    ]
   },
   "ts": {
-   "checkedAt": "2026-12-14T09:50:54.171Z",
+   "checkedAt": "2026-12-15T15:55:35.243Z",
    "ok": true,
    "items": [
     {
@@ -1765,9 +1763,19 @@
    ]
   },
   "fide": {
-   "checkedAt": "2026-12-14T09:50:54.171Z",
+   "checkedAt": "2026-12-15T15:55:35.243Z",
    "ok": true,
    "items": [
+    {
+     "name": "Adar Tarhan wins 2026 Turkish Championship",
+     "url": "https://www.fide.com/adar-tarhan-wins-2026-turkish-championship/",
+     "published": "2026-12-14"
+    },
+    {
+     "name": "Istanbul prepares for a spectacular end to the chess year",
+     "url": "https://www.fide.com/istanbul-prepares-for-a-spectacular-end-to-the-chess-year/",
+     "published": "2026-12-14"
+    },
     {
      "name": "Lorenzo Lodici and Olga Zimina claim 2026 Italian Chess Championship titles",
      "url": "https://www.fide.com/lorenzo-lodici-and-olga-zimina-claim-2026-italian-chess-championship-titles/",
@@ -1807,16 +1815,6 @@
      "name": "Statement by the FIDE Council",
      "url": "https://www.fide.com/statement-by-the-fide-council-2/",
      "published": "2026-12-11"
-    },
-    {
-     "name": "Javokhir Sindarov is the new World Champion",
-     "url": "https://www.fide.com/javokhir-sindarov-is-the-new-world-champion/",
-     "published": "2026-12-10"
-    },
-    {
-     "name": "FIDE World U7-17 Rapid and Blitz Championships underway in Egypt",
-     "url": "https://www.fide.com/fide-world-u7-17-rapid-and-blitz-championships-underway-in-egypt/",
-     "published": "2026-12-10"
     }
    ]
   }
