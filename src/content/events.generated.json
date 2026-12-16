@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-15T15:55:35.243Z",
+ "generatedAt": "2026-12-16T09:42:45.111Z",
  "sources": {
   "ap": {
-   "checkedAt": "2026-12-15T15:55:35.243Z",
+   "checkedAt": "2026-12-16T09:42:45.111Z",
    "ok": true,
    "items": [
     {
@@ -112,7 +112,7 @@
    ]
   },
   "aicf": {
-   "checkedAt": "2026-12-15T15:55:35.243Z",
+   "checkedAt": "2026-12-16T09:42:45.111Z",
    "ok": true,
    "items": [
     {
@@ -148,15 +148,6 @@
      "start": "2026-10-30",
      "end": "2026-11-07",
      "place": "Chennai , Tamil Nadu",
-     "url": "https://aicf.in/all-events/"
-    },
-    {
-     "name": "8th SHAASTRA Rapid FIDE Rated Chess Tournament 2026",
-     "code": "501271",
-     "start": "2026-10-31",
-     "end": "2026-10-31",
-     "place": "Tamil Nadu",
-     "brochure": "https://aicf.in/wp-content/uploads/2026/10/8th-Shaastra-Rapid-FIDE-Chess-Tournament-2026.pdf-1_compressed.pdf",
      "url": "https://aicf.in/all-events/"
     },
     {
@@ -1290,6 +1281,15 @@
      "url": "https://aicf.in/all-events/"
     },
     {
+     "name": "Sri M.S.Venkataraman Memorial 11th International Fide Rating Chess Tournament 2026-27",
+     "code": "513557",
+     "start": "2027-01-23",
+     "end": "2027-01-26",
+     "place": "Tamil Nadu",
+     "brochure": "https://aicf.in/wp-content/uploads/2026/12/11th-SRI-MSV-Memorial-FIDE-Rated-Brochure-compressed.pdf",
+     "url": "https://aicf.in/all-events/"
+    },
+    {
      "name": "AICF’s Smart Girls Project All India Open FIDE Rated Chess Tournament 2027",
      "code": "499276",
      "start": "2027-01-23",
@@ -1657,7 +1657,7 @@
    ]
   },
   "ts": {
-   "checkedAt": "2026-12-15T15:55:35.243Z",
+   "checkedAt": "2026-12-16T09:42:45.111Z",
    "ok": true,
    "items": [
     {
@@ -1763,9 +1763,14 @@
    ]
   },
   "fide": {
-   "checkedAt": "2026-12-15T15:55:35.243Z",
+   "checkedAt": "2026-12-16T09:42:45.111Z",
    "ok": true,
    "items": [
+    {
+     "name": "Champions crowned in Cairo: 2026 FIDE World U7-17 Rapid and Blitz Championships wrap up",
+     "url": "https://www.fide.com/winners-crowned-at-fide-world-u7-17-rapid-and-blitz-championships/",
+     "published": "2026-12-15"
+    },
     {
      "name": "Adar Tarhan wins 2026 Turkish Championship",
      "url": "https://www.fide.com/adar-tarhan-wins-2026-turkish-championship/",
@@ -1809,11 +1814,6 @@
     {
      "name": "Faustino Oro becomes the youngest Argentine Chess Champion in history",
      "url": "https://www.fide.com/faustino-oro-becomes-the-youngest-argentine-chess-champion-in-history/",
-     "published": "2026-12-11"
-    },
-    {
-     "name": "Statement by the FIDE Council",
-     "url": "https://www.fide.com/statement-by-the-fide-council-2/",
      "published": "2026-12-11"
     }
    ]
