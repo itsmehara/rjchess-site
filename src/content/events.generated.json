@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-16T09:42:45.111Z",
+ "generatedAt": "2026-12-17T02:02:10.352Z",
  "sources": {
   "ap": {
    "checkedAt": "2026-12-16T09:42:45.111Z",
-   "ok": true,
+   "ok": false,
    "items": [
     {
      "name": "SIAFURO MONTESSORI SCHOOL AP STATE OPEN CHESS TOURNAMENT 2026 (BHIMAVARAM)",
@@ -109,11 +109,13 @@
      "url": "https://apchess.org/event-details/details/all/1794",
      "completed": true
     }
-   ]
+   ],
+   "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+   "failedAt": "2026-12-17T02:02:10.352Z"
   },
   "aicf": {
    "checkedAt": "2026-12-16T09:42:45.111Z",
-   "ok": true,
+   "ok": false,
    "items": [
     {
      "name": "Chessinfo & Golden Knights Chess Academy – 1st International FIDE Rating Open Chess Tournament 2026",
@@ -1654,12 +1656,19 @@
      "place": "Karnataka",
      "url": "https://aicf.in/all-events/"
     }
-   ]
+   ],
+   "error": "fetch failed",
+   "failedAt": "2026-12-17T02:02:10.352Z"
   },
   "ts": {
-   "checkedAt": "2026-12-16T09:42:45.111Z",
+   "checkedAt": "2026-12-17T02:02:10.352Z",
    "ok": true,
    "items": [
+    {
+     "name": "63rd TELANGANA STATE RANKING CHESS TOURNAMENT 2026",
+     "url": "https://www.chesstelangana.com/event/63rd-telangana-state-ranking-chess-tournament-2026/",
+     "published": "2026-12-16"
+    },
     {
      "name": "TELANGANA STATE UNDER-19 JUNIOR CHESS CHAMPIONSHIP – 2026",
      "url": "https://www.chesstelangana.com/event/telangana-state-under-19-junior-chess-championship-2026/",
@@ -1754,16 +1763,11 @@
      "name": "1st MERIDIAN ALL INDIA OPEN RAPID FIDE RATING CHESS TOURNAMENT – 2026",
      "url": "https://www.chesstelangana.com/event/1st-meridian-all-india-open-rapid-fide-rating-chess-tournament-2026/",
      "published": "2026-05-14"
-    },
-    {
-     "name": "Hyderabad District Under 17 Boys & Girls Chess Championship – 2026",
-     "url": "https://www.chesstelangana.com/event/hyderabad-district-under-17-boys-girls-chess-championship-2026/",
-     "published": "2026-05-08"
     }
    ]
   },
   "fide": {
-   "checkedAt": "2026-12-16T09:42:45.111Z",
+   "checkedAt": "2026-12-17T02:02:10.352Z",
    "ok": true,
    "items": [
     {
