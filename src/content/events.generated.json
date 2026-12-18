@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-17T02:02:10.352Z",
+ "generatedAt": "2026-12-18T01:13:24.061Z",
  "sources": {
   "ap": {
-   "checkedAt": "2026-12-16T09:42:45.111Z",
-   "ok": false,
+   "checkedAt": "2026-12-18T01:13:24.061Z",
+   "ok": true,
    "items": [
     {
      "name": "SIAFURO MONTESSORI SCHOOL AP STATE OPEN CHESS TOURNAMENT 2026 (BHIMAVARAM)",
@@ -109,41 +109,12 @@
      "url": "https://apchess.org/event-details/details/all/1794",
      "completed": true
     }
-   ],
-   "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-   "failedAt": "2026-12-17T02:02:10.352Z"
+   ]
   },
   "aicf": {
-   "checkedAt": "2026-12-16T09:42:45.111Z",
-   "ok": false,
+   "checkedAt": "2026-12-18T01:13:24.061Z",
+   "ok": true,
    "items": [
-    {
-     "name": "Chessinfo & Golden Knights Chess Academy – 1st International FIDE Rating Open Chess Tournament 2026",
-     "code": "494154",
-     "start": "2026-10-28",
-     "end": "2026-11-01",
-     "place": "Tirupattur DT, Tamil Nadu",
-     "brochure": "https://aicf.in/wp-content/uploads/2026/09/Chessinfo-GKCA_FIDE_Open_2026.pdf",
-     "url": "https://aicf.in/all-events/"
-    },
-    {
-     "name": "2nd Jalpaiguri CPPF International FIDE Rated Open Classical Chess Tournament 2026",
-     "code": "492657",
-     "start": "2026-10-28",
-     "end": "2026-11-02",
-     "place": "Jalpaiguri, WB",
-     "brochure": "https://aicf.in/wp-content/uploads/2026/08/2nd-Jalpaiguri-CPPF-International-Fide-Rated-Classical-Open-Chess-TMT-2026.pdf",
-     "url": "https://aicf.in/all-events/"
-    },
-    {
-     "name": "7TH SSS INTERNATIONAL BELOW 1800 FIDE RATED CHESS TOURNAMENT",
-     "code": "490387",
-     "start": "2026-10-30",
-     "end": "2026-11-01",
-     "place": "Pudukkottai, Tamil Nadu",
-     "brochure": "https://aicf.in/wp-content/uploads/2026/08/7th-SSS-international-2_11zon.pdf",
-     "url": "https://aicf.in/all-events/"
-    },
     {
      "name": "1st Chola Chess Open International Grandmasters Chess Tournament 2026",
      "code": "500978",
@@ -153,65 +124,11 @@
      "url": "https://aicf.in/all-events/"
     },
     {
-     "name": "Lambardar Gaya Prasad Memorial FIDE rated Open Rapid Tournament",
-     "code": "496209",
-     "start": "2026-10-31",
-     "end": "2026-11-01",
-     "place": "UP",
-     "brochure": "https://aicf.in/wp-content/uploads/2026/09/LGM_-Fide-rated-Rapid-and-Blitz-2026-tournament_Bah_flyer.pdf",
-     "url": "https://aicf.in/all-events/"
-    },
-    {
      "name": "BIHAR STATE SENIOR FIDE RATING CHESS CHAMPIONSHIP -2026",
      "code": "506119",
      "start": "2026-10-31",
      "end": "2026-11-04",
      "place": "Bihar",
-     "url": "https://aicf.in/all-events/"
-    },
-    {
-     "name": "Lambardar Gya Prasad Memorial FIDE-RATED OPEN BLITZ CHESS TOURNAMENT",
-     "code": "496210",
-     "start": "2026-11-01",
-     "end": "2026-11-01",
-     "place": "UP",
-     "brochure": "https://aicf.in/wp-content/uploads/2026/09/LGM_-Fide-rated-Rapid-and-Blitz-2026-tournament_Bah_flyer.pdf",
-     "url": "https://aicf.in/all-events/"
-    },
-    {
-     "name": "Friends chess club 2nd International Rapid Rating chess tournament 2026",
-     "code": "505735",
-     "start": "2026-11-01",
-     "end": "2026-11-01",
-     "place": "Tamil Nadu",
-     "brochure": "https://aicf.in/wp-content/uploads/2026/10/FRIENDS-RAOID-RATING-1.11.2026-2.pdf",
-     "url": "https://aicf.in/all-events/"
-    },
-    {
-     "name": "2nd G H Raisoni Memorial Solapur International FIDE Rapid Rating Chess Tournament 2026",
-     "code": "504056",
-     "start": "2026-11-01",
-     "end": "2026-11-01",
-     "place": "Solapur, Maharashtra",
-     "brochure": "https://aicf.in/wp-content/uploads/2026/10/2nd-G-H-Raisoni-Memorial-Solapur-International-FIDE-Rapid-Rating-Chess-Tournament-20261-1.pdf",
-     "url": "https://aicf.in/all-events/"
-    },
-    {
-     "name": "2nd Nihar seva Foundation international rapid Rating chess Tournament",
-     "code": "504551",
-     "start": "2026-11-01",
-     "end": "2026-11-01",
-     "place": "Gujarat",
-     "brochure": "https://aicf.in/wp-content/uploads/2026/10/2nd_Nihar_Seva_Foundation_International_Open_2026_Brochure_FINAL_HD-1.pdf",
-     "url": "https://aicf.in/all-events/"
-    },
-    {
-     "name": "The NEST School 1st International FIDE Rated Rapid Chess Tournament – 2026",
-     "code": "489381",
-     "start": "2026-11-01",
-     "end": "2026-11-01",
-     "place": "Chennai , Tamil Nadu",
-     "brochure": "https://aicf.in/wp-content/uploads/2026/10/The_nest_school_international_rapid_chess_tournament_ten_ten_chess_academy-2.pdf",
      "url": "https://aicf.in/all-events/"
     },
     {
@@ -1402,6 +1319,7 @@
      "start": "2027-01-31",
      "end": "2027-01-31",
      "place": "Maharashtra",
+     "brochure": "https://aicf.in/wp-content/uploads/2026/12/Checkmate_Cancer_2ndRCC.pdf",
      "url": "https://aicf.in/all-events/"
     },
     {
@@ -1632,6 +1550,14 @@
      "url": "https://aicf.in/all-events/"
     },
     {
+     "name": "Vellore Institute of Technology 1st International FIDE Rating Open Chess Tournament",
+     "code": "512621",
+     "start": "2027-05-19",
+     "end": "2027-05-23",
+     "place": "Tamil Nadu",
+     "url": "https://aicf.in/all-events/"
+    },
+    {
      "name": "Summer Cup Below 1800 International Fide Rating Chess Tournament 2027",
      "code": "506146",
      "start": "2027-06-18",
@@ -1656,12 +1582,10 @@
      "place": "Karnataka",
      "url": "https://aicf.in/all-events/"
     }
-   ],
-   "error": "fetch failed",
-   "failedAt": "2026-12-17T02:02:10.352Z"
+   ]
   },
   "ts": {
-   "checkedAt": "2026-12-17T02:02:10.352Z",
+   "checkedAt": "2026-12-18T01:13:24.061Z",
    "ok": true,
    "items": [
     {
@@ -1767,7 +1691,7 @@
    ]
   },
   "fide": {
-   "checkedAt": "2026-12-17T02:02:10.352Z",
+   "checkedAt": "2026-12-18T01:13:24.061Z",
    "ok": true,
    "items": [
     {
