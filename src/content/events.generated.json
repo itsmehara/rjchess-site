@@ -1,18 +1,10 @@
 {
- "generatedAt": "2026-12-19T01:01:11.823Z",
+ "generatedAt": "2026-12-20T00:27:36.513Z",
  "sources": {
   "ap": {
-   "checkedAt": "2026-12-19T01:01:11.823Z",
+   "checkedAt": "2026-12-20T00:27:36.513Z",
    "ok": true,
    "items": [
-    {
-     "name": "SIAFURO MONTESSORI SCHOOL AP STATE OPEN CHESS TOURNAMENT 2026 (BHIMAVARAM)",
-     "start": "2026-12-20",
-     "url": "https://apchess.org/event-details/details/all/1824",
-     "brochure": "https://apchess.org/assets/events/brochures/1797323051_9753.PDF",
-     "register": "https://apchess.org/signin",
-     "completed": false
-    },
     {
      "name": "GANGADASARI AP STATE OPEN CHESS TOURNAMENT -2026 ( NANDYAL)",
      "start": "2026-12-26",
@@ -112,7 +104,7 @@
    ]
   },
   "aicf": {
-   "checkedAt": "2026-12-19T01:01:11.823Z",
+   "checkedAt": "2026-12-20T00:27:36.513Z",
    "ok": true,
    "items": [
     {
@@ -121,14 +113,6 @@
      "start": "2026-10-30",
      "end": "2026-11-07",
      "place": "Chennai , Tamil Nadu",
-     "url": "https://aicf.in/all-events/"
-    },
-    {
-     "name": "BIHAR STATE SENIOR FIDE RATING CHESS CHAMPIONSHIP -2026",
-     "code": "506119",
-     "start": "2026-10-31",
-     "end": "2026-11-04",
-     "place": "Bihar",
      "url": "https://aicf.in/all-events/"
     },
     {
@@ -1586,7 +1570,7 @@
    ]
   },
   "ts": {
-   "checkedAt": "2026-12-19T01:01:11.823Z",
+   "checkedAt": "2026-12-20T00:27:36.513Z",
    "ok": true,
    "items": [
     {
@@ -1692,7 +1676,7 @@
    ]
   },
   "fide": {
-   "checkedAt": "2026-12-19T01:01:11.823Z",
+   "checkedAt": "2026-12-20T00:27:36.513Z",
    "ok": true,
    "items": [
     {
