@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-20T00:27:36.513Z",
+ "generatedAt": "2026-12-21T00:54:30.587Z",
  "sources": {
   "ap": {
-   "checkedAt": "2026-12-20T00:27:36.513Z",
+   "checkedAt": "2026-12-21T00:54:30.587Z",
    "ok": true,
    "items": [
     {
@@ -104,7 +104,7 @@
    ]
   },
   "aicf": {
-   "checkedAt": "2026-12-20T00:27:36.513Z",
+   "checkedAt": "2026-12-21T00:54:30.587Z",
    "ok": true,
    "items": [
     {
@@ -113,14 +113,6 @@
      "start": "2026-10-30",
      "end": "2026-11-07",
      "place": "Chennai , Tamil Nadu",
-     "url": "https://aicf.in/all-events/"
-    },
-    {
-     "name": "Odisha State Women FIDE Rated Chess Championship 2026",
-     "code": "505918",
-     "start": "2026-11-02",
-     "end": "2026-11-05",
-     "place": "Odisha",
      "url": "https://aicf.in/all-events/"
     },
     {
@@ -1570,7 +1562,7 @@
    ]
   },
   "ts": {
-   "checkedAt": "2026-12-20T00:27:36.513Z",
+   "checkedAt": "2026-12-21T00:54:30.587Z",
    "ok": true,
    "items": [
     {
@@ -1676,7 +1668,7 @@
    ]
   },
   "fide": {
-   "checkedAt": "2026-12-20T00:27:36.513Z",
+   "checkedAt": "2026-12-21T00:54:30.587Z",
    "ok": true,
    "items": [
     {
