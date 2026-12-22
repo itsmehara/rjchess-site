@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-21T00:54:30.587Z",
+ "generatedAt": "2026-12-22T03:00:41.681Z",
  "sources": {
   "ap": {
    "checkedAt": "2026-12-21T00:54:30.587Z",
-   "ok": true,
+   "ok": false,
    "items": [
     {
      "name": "GANGADASARI AP STATE OPEN CHESS TOURNAMENT -2026 ( NANDYAL)",
@@ -101,11 +101,13 @@
      "url": "https://apchess.org/event-details/details/all/1794",
      "completed": true
     }
-   ]
+   ],
+   "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+   "failedAt": "2026-12-22T03:00:41.681Z"
   },
   "aicf": {
    "checkedAt": "2026-12-21T00:54:30.587Z",
-   "ok": true,
+   "ok": false,
    "items": [
     {
      "name": "1st Chola Chess Open International Grandmasters Chess Tournament 2026",
@@ -1559,10 +1561,12 @@
      "place": "Karnataka",
      "url": "https://aicf.in/all-events/"
     }
-   ]
+   ],
+   "error": "fetch failed",
+   "failedAt": "2026-12-22T03:00:41.681Z"
   },
   "ts": {
-   "checkedAt": "2026-12-21T00:54:30.587Z",
+   "checkedAt": "2026-12-22T03:00:41.681Z",
    "ok": true,
    "items": [
     {
@@ -1668,7 +1672,7 @@
    ]
   },
   "fide": {
-   "checkedAt": "2026-12-21T00:54:30.587Z",
+   "checkedAt": "2026-12-22T03:00:41.681Z",
    "ok": true,
    "items": [
     {
