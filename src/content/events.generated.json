@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T03:00:41.681Z",
+ "generatedAt": "2026-12-23T01:57:41.863Z",
  "sources": {
   "ap": {
    "checkedAt": "2026-12-21T00:54:30.587Z",
@@ -103,7 +103,7 @@
     }
    ],
    "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-   "failedAt": "2026-12-22T03:00:41.681Z"
+   "failedAt": "2026-12-23T01:57:41.863Z"
   },
   "aicf": {
    "checkedAt": "2026-12-21T00:54:30.587Z",
@@ -1563,10 +1563,10 @@
     }
    ],
    "error": "fetch failed",
-   "failedAt": "2026-12-22T03:00:41.681Z"
+   "failedAt": "2026-12-23T01:57:41.863Z"
   },
   "ts": {
-   "checkedAt": "2026-12-22T03:00:41.681Z",
+   "checkedAt": "2026-12-23T01:57:41.863Z",
    "ok": true,
    "items": [
     {
@@ -1672,9 +1672,19 @@
    ]
   },
   "fide": {
-   "checkedAt": "2026-12-22T03:00:41.681Z",
+   "checkedAt": "2026-12-23T01:57:41.863Z",
    "ok": true,
    "items": [
+    {
+     "name": "FIDE Extraordinary General Assembly 2026: List of Member Federations having right to vote",
+     "url": "https://www.fide.com/fide-extraordinary-general-assembly-2026-list-of-member-federations-having-right-to-vote-2/",
+     "published": "2026-12-22"
+    },
+    {
+     "name": "FIDE Circuit 2026-27: Sindarov leads before the final competition of the year",
+     "url": "https://www.fide.com/fide-circuit-2026-27-sindarov-leads-before-the-final-competition-of-the-year/",
+     "published": "2026-12-22"
+    },
     {
      "name": "Chess brings together refugee and host communities at the 2026 Kakuma and Kalobeyei End of Year Tournament",
      "url": "https://www.fide.com/chess-brings-together-refugee-and-host-communities-at-the-2026-kakuma-and-kalobeyei-end-of-year-tournament/",
@@ -1713,16 +1723,6 @@
     {
      "name": "Salesforce FIDE World Championship Match 2026: A new chapter in chess history closes under the sign of science",
      "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-a-new-chapter-in-chess-history-closes-under-the-sign-of-science/",
-     "published": "2026-12-12"
-    },
-    {
-     "name": "Gukesh opens up about life beyond the World Championship",
-     "url": "https://www.fide.com/gukesh-opens-up-about-life-beyond-the-world-championship/",
-     "published": "2026-12-12"
-    },
-    {
-     "name": "FIDE Extraordinary General Assembly 2026: List of Member Federations having right to vote",
-     "url": "https://www.fide.com/fide-extraordinary-general-assembly-2026-list-of-member-federations-having-right-to-vote/",
      "published": "2026-12-12"
     }
    ]
