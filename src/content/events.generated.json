@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T01:57:41.863Z",
+ "generatedAt": "2026-12-24T02:14:05.069Z",
  "sources": {
   "ap": {
    "checkedAt": "2026-12-21T00:54:30.587Z",
@@ -103,29 +103,12 @@
     }
    ],
    "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-   "failedAt": "2026-12-23T01:57:41.863Z"
+   "failedAt": "2026-12-24T02:14:05.069Z"
   },
   "aicf": {
-   "checkedAt": "2026-12-21T00:54:30.587Z",
-   "ok": false,
+   "checkedAt": "2026-12-24T02:14:05.069Z",
+   "ok": true,
    "items": [
-    {
-     "name": "1st Chola Chess Open International Grandmasters Chess Tournament 2026",
-     "code": "500978",
-     "start": "2026-10-30",
-     "end": "2026-11-07",
-     "place": "Chennai , Tamil Nadu",
-     "url": "https://aicf.in/all-events/"
-    },
-    {
-     "name": "The Resurrection Race III Open Standard FIDE Rated Chess Tournament 2026",
-     "code": "505082",
-     "start": "2026-11-02",
-     "end": "2026-11-07",
-     "place": "West Bengal",
-     "brochure": "https://aicf.in/wp-content/uploads/2026/10/The-Resurrection-Race-III-2026-FIDE-RATED.pdf",
-     "url": "https://aicf.in/all-events/"
-    },
     {
      "name": "3rd T-RERA Open FIDE Rating International Chess Tournament, 2026",
      "code": "499402",
@@ -133,15 +116,6 @@
      "end": "2026-11-10",
      "place": "Tripura",
      "brochure": "https://aicf.in/wp-content/uploads/2026/10/T-Rera-3rd_2026.pdf",
-     "url": "https://aicf.in/all-events/"
-    },
-    {
-     "name": "2nd Shefali Memorial International Open FIDE Rating Rapid Chess Tournament 2026",
-     "code": "499400",
-     "start": "2026-11-07",
-     "end": "2026-11-08",
-     "place": "Tripura",
-     "brochure": "https://aicf.in/wp-content/uploads/2026/09/2nd-Shafali-Rapid-Prospuctus.pdf",
      "url": "https://aicf.in/all-events/"
     },
     {
@@ -842,7 +816,7 @@
      "start": "2026-12-26",
      "end": "2026-12-27",
      "place": "Dehradun, Uttarakhand",
-     "brochure": "https://aicf.in/wp-content/uploads/2026/11/255935.png",
+     "brochure": "https://aicf.in/wp-content/uploads/2026/12/Vedic-Chess-Final-Circular.pdf",
      "url": "https://aicf.in/all-events/"
     },
     {
@@ -972,9 +946,18 @@
      "url": "https://aicf.in/all-events/"
     },
     {
+     "name": "8th Tata Steel Festival Rapid Rating Chess Tournament 2027",
+     "code": "516673",
+     "start": "2027-01-07",
+     "end": "2027-01-07",
+     "place": "Kolkata",
+     "url": "https://aicf.in/all-events/"
+    },
+    {
      "name": "TATA STEEL CHESS INDIA – RAPID 2027",
      "code": "505928",
      "start": "2027-01-07",
+     "end": "2027-01-08",
      "place": "Kolkata",
      "url": "https://aicf.in/all-events/"
     },
@@ -1213,6 +1196,15 @@
      "url": "https://aicf.in/all-events/"
     },
     {
+     "name": "7th Navin Kumar Sinha Memorial Open International FIDE Rapid Rating Chess Tournament 2027",
+     "code": "516484",
+     "start": "2027-01-24",
+     "end": "2027-01-24",
+     "place": "Jharkhand",
+     "brochure": "https://aicf.in/wp-content/uploads/2026/12/7th-Navin-Kumar-Sinha-Memorial-Open-International-FIDE-Rapid-Rating-Chess-Tournament-2027.pdf",
+     "url": "https://aicf.in/all-events/"
+    },
+    {
      "name": "1st Pixel All India Open FIDE rated Rapid Tournament",
      "code": "506782",
      "start": "2027-01-24",
@@ -1308,6 +1300,15 @@
      "end": "2027-02-06",
      "place": "Goa",
      "brochure": "https://aicf.in/wp-content/uploads/2026/11/2027-Goa-GM.pdf",
+     "url": "https://aicf.in/all-events/"
+    },
+    {
+     "name": "Zion-Alwin Group of Schools 5th International FIDE Rating Open Chess Tournament",
+     "code": "515711",
+     "start": "2027-02-04",
+     "end": "2027-02-07",
+     "place": "Tamil Nadu",
+     "brochure": "https://aicf.in/wp-content/uploads/2026/12/Zion-Alwin-5th-International-FIDE-Rating-Chess-Tournament-2026-27-compressed.pdf",
      "url": "https://aicf.in/all-events/"
     },
     {
@@ -1561,12 +1562,10 @@
      "place": "Karnataka",
      "url": "https://aicf.in/all-events/"
     }
-   ],
-   "error": "fetch failed",
-   "failedAt": "2026-12-23T01:57:41.863Z"
+   ]
   },
   "ts": {
-   "checkedAt": "2026-12-23T01:57:41.863Z",
+   "checkedAt": "2026-12-24T02:14:05.069Z",
    "ok": true,
    "items": [
     {
@@ -1672,9 +1671,19 @@
    ]
   },
   "fide": {
-   "checkedAt": "2026-12-23T01:57:41.863Z",
+   "checkedAt": "2026-12-24T02:14:05.069Z",
    "ok": true,
    "items": [
+    {
+     "name": "15th India National Schools Chess Championship breaks participation record",
+     "url": "https://www.fide.com/15th-india-national-schools-chess-championships-break-participation-record/",
+     "published": "2026-12-23"
+    },
+    {
+     "name": "Chennai, home of Viswanathan Anand, to host inaugural round of the Total Chess World Championship Tour in March 2027",
+     "url": "https://www.fide.com/chennai-home-of-viswanathan-anand-to-host-inaugural-round-of-total-chess-world-championship-tour-in-march-2027/",
+     "published": "2026-12-23"
+    },
     {
      "name": "FIDE Extraordinary General Assembly 2026: List of Member Federations having right to vote",
      "url": "https://www.fide.com/fide-extraordinary-general-assembly-2026-list-of-member-federations-having-right-to-vote-2/",
@@ -1714,16 +1723,6 @@
      "name": "Lorenzo Lodici and Olga Zimina claim 2026 Italian Chess Championship titles",
      "url": "https://www.fide.com/lorenzo-lodici-and-olga-zimina-claim-2026-italian-chess-championship-titles/",
      "published": "2026-12-13"
-    },
-    {
-     "name": "Uzbekistan and Kazakhstan dominate FIDE World U7-17 Rapid Championship",
-     "url": "https://www.fide.com/uzbekistan-and-kazakhstan-dominate-fide-world-u7-17-rapid-championship/",
-     "published": "2026-12-13"
-    },
-    {
-     "name": "Salesforce FIDE World Championship Match 2026: A new chapter in chess history closes under the sign of science",
-     "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-a-new-chapter-in-chess-history-closes-under-the-sign-of-science/",
-     "published": "2026-12-12"
     }
    ]
   }
