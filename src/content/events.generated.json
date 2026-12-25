@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-24T02:14:05.069Z",
+ "generatedAt": "2026-12-25T02:09:57.468Z",
  "sources": {
   "ap": {
-   "checkedAt": "2026-12-21T00:54:30.587Z",
-   "ok": false,
+   "checkedAt": "2026-12-25T02:09:57.468Z",
+   "ok": true,
    "items": [
     {
      "name": "GANGADASARI AP STATE OPEN CHESS TOURNAMENT -2026 ( NANDYAL)",
@@ -101,12 +101,10 @@
      "url": "https://apchess.org/event-details/details/all/1794",
      "completed": true
     }
-   ],
-   "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-   "failedAt": "2026-12-24T02:14:05.069Z"
+   ]
   },
   "aicf": {
-   "checkedAt": "2026-12-24T02:14:05.069Z",
+   "checkedAt": "2026-12-25T02:09:57.468Z",
    "ok": true,
    "items": [
     {
@@ -1150,6 +1148,7 @@
      "start": "2027-01-22",
      "end": "2027-01-24",
      "place": "Mumbai, Maharashtra",
+     "brochure": "https://aicf.in/wp-content/uploads/2026/12/8th-Khannur-.pdf",
      "url": "https://aicf.in/all-events/"
     },
     {
@@ -1317,6 +1316,15 @@
      "start": "2027-02-06",
      "end": "2027-02-07",
      "place": "Tamil Nadu",
+     "url": "https://aicf.in/all-events/"
+    },
+    {
+     "name": "Sparkles FIDE Rapid Rating Chess Tournament 2027 by Chess At School",
+     "code": "517543",
+     "start": "2027-02-07",
+     "end": "2027-02-07",
+     "place": "Maharashtra",
+     "brochure": "https://aicf.in/wp-content/uploads/2026/12/Sparkles_Rapid_Rating_Chess_Tournament_2027_AICF_Under_2MB.pdf",
      "url": "https://aicf.in/all-events/"
     },
     {
@@ -1565,7 +1573,7 @@
    ]
   },
   "ts": {
-   "checkedAt": "2026-12-24T02:14:05.069Z",
+   "checkedAt": "2026-12-25T02:09:57.468Z",
    "ok": true,
    "items": [
     {
@@ -1671,9 +1679,19 @@
    ]
   },
   "fide": {
-   "checkedAt": "2026-12-24T02:14:05.069Z",
+   "checkedAt": "2026-12-25T02:09:57.468Z",
    "ok": true,
    "items": [
+    {
+     "name": "Timur Turlov and Enes Efendioğlu discuss World Rapid and Blitz Championships and the rise of Turkish chess",
+     "url": "https://www.fide.com/timur-turlov-and-enes-efendioglu-discuss-world-rapid-and-blitz-championships-and-the-rise-of-turkish-chess/",
+     "published": "2026-12-24"
+    },
+    {
+     "name": "North American Junior Championship 2026: Tani Adewumi and Sophie Li claim titles",
+     "url": "https://www.fide.com/2026-north-american-junior-championship/",
+     "published": "2026-12-24"
+    },
     {
      "name": "15th India National Schools Chess Championship breaks participation record",
      "url": "https://www.fide.com/15th-india-national-schools-chess-championships-break-participation-record/",
@@ -1713,16 +1731,6 @@
      "name": "Adar Tarhan wins 2026 Turkish Championship",
      "url": "https://www.fide.com/adar-tarhan-wins-2026-turkish-championship/",
      "published": "2026-12-14"
-    },
-    {
-     "name": "Istanbul prepares for a spectacular end to the chess year",
-     "url": "https://www.fide.com/istanbul-prepares-for-a-spectacular-end-to-the-chess-year/",
-     "published": "2026-12-14"
-    },
-    {
-     "name": "Lorenzo Lodici and Olga Zimina claim 2026 Italian Chess Championship titles",
-     "url": "https://www.fide.com/lorenzo-lodici-and-olga-zimina-claim-2026-italian-chess-championship-titles/",
-     "published": "2026-12-13"
     }
    ]
   }
