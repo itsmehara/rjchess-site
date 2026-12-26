@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-25T02:09:57.468Z",
+ "generatedAt": "2026-12-26T02:02:11.676Z",
  "sources": {
   "ap": {
-   "checkedAt": "2026-12-25T02:09:57.468Z",
+   "checkedAt": "2026-12-26T02:02:11.676Z",
    "ok": true,
    "items": [
     {
@@ -104,18 +104,9 @@
    ]
   },
   "aicf": {
-   "checkedAt": "2026-12-25T02:09:57.468Z",
+   "checkedAt": "2026-12-26T02:02:11.676Z",
    "ok": true,
    "items": [
-    {
-     "name": "3rd T-RERA Open FIDE Rating International Chess Tournament, 2026",
-     "code": "499402",
-     "start": "2026-11-04",
-     "end": "2026-11-10",
-     "place": "Tripura",
-     "brochure": "https://aicf.in/wp-content/uploads/2026/10/T-Rera-3rd_2026.pdf",
-     "url": "https://aicf.in/all-events/"
-    },
     {
      "name": "Sivakasi Chess Club FIDE Rated Open Tournament 2026",
      "code": "499398",
@@ -1573,7 +1564,7 @@
    ]
   },
   "ts": {
-   "checkedAt": "2026-12-25T02:09:57.468Z",
+   "checkedAt": "2026-12-26T02:02:11.676Z",
    "ok": true,
    "items": [
     {
@@ -1679,9 +1670,14 @@
    ]
   },
   "fide": {
-   "checkedAt": "2026-12-25T02:09:57.468Z",
+   "checkedAt": "2026-12-26T02:02:11.676Z",
    "ok": true,
    "items": [
+    {
+     "name": "FIDE and Freedom Holding Corp. sign memorandum outlining €14 million in support for chess in 2027",
+     "url": "https://www.fide.com/fide-and-freedom-holding-corp-sign-memorandum-outlining-e14-million-in-support-for-chess-in-2027/",
+     "published": "2026-12-25"
+    },
     {
      "name": "Timur Turlov and Enes Efendioğlu discuss World Rapid and Blitz Championships and the rise of Turkish chess",
      "url": "https://www.fide.com/timur-turlov-and-enes-efendioglu-discuss-world-rapid-and-blitz-championships-and-the-rise-of-turkish-chess/",
@@ -1726,11 +1722,6 @@
      "name": "Champions crowned in Cairo: 2026 FIDE World U7-17 Rapid and Blitz Championships wrap up",
      "url": "https://www.fide.com/winners-crowned-at-fide-world-u7-17-rapid-and-blitz-championships/",
      "published": "2026-12-15"
-    },
-    {
-     "name": "Adar Tarhan wins 2026 Turkish Championship",
-     "url": "https://www.fide.com/adar-tarhan-wins-2026-turkish-championship/",
-     "published": "2026-12-14"
     }
    ]
   }
