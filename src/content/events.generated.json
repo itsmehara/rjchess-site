@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-26T02:02:11.676Z",
+ "generatedAt": "2026-12-27T01:10:49.098Z",
  "sources": {
   "ap": {
-   "checkedAt": "2026-12-26T02:02:11.676Z",
+   "checkedAt": "2026-12-27T01:10:49.098Z",
    "ok": true,
    "items": [
     {
@@ -11,14 +11,6 @@
      "url": "https://apchess.org/event-details/details/all/1823",
      "brochure": "https://apchess.org/assets/events/brochures/1796960318_4804.pdf",
      "register": "https://apchess.org/event-details/register/all/1823",
-     "completed": false
-    },
-    {
-     "name": "SASTRYBALM AP OPEN RAPID CHESS TOURNAMENT 2026 (VIJAYAWADA)",
-     "start": "2026-12-27",
-     "url": "https://apchess.org/event-details/details/all/1825",
-     "brochure": "https://apchess.org/assets/events/brochures/1797171290_5692.PDF",
-     "register": "https://apchess.org/signin",
      "completed": false
     },
     {
@@ -104,7 +96,7 @@
    ]
   },
   "aicf": {
-   "checkedAt": "2026-12-26T02:02:11.676Z",
+   "checkedAt": "2026-12-27T01:10:49.098Z",
    "ok": true,
    "items": [
     {
@@ -1415,7 +1407,7 @@
      "url": "https://aicf.in/all-events/"
     },
     {
-     "name": "DRAGON CHESS ACADEMY 2ND INTERNATIONAL BELOW 1700 FIDE CHESS TOURNAMENT",
+     "name": "DRAGON CHESS ACADEMY 2ND INTERNATIONAL BELOW 1750 FIDE CHESS TOURNAMENT",
      "code": "503298",
      "start": "2027-02-26",
      "end": "2027-02-28",
@@ -1564,7 +1556,7 @@
    ]
   },
   "ts": {
-   "checkedAt": "2026-12-26T02:02:11.676Z",
+   "checkedAt": "2026-12-27T01:10:49.098Z",
    "ok": true,
    "items": [
     {
@@ -1670,9 +1662,19 @@
    ]
   },
   "fide": {
-   "checkedAt": "2026-12-26T02:02:11.676Z",
+   "checkedAt": "2026-12-27T01:10:49.098Z",
    "ok": true,
    "items": [
+    {
+     "name": "FIDE World Rapid Championship 2026 Day 1: Sarana leads Open, 4-way tie in Women",
+     "url": "https://www.fide.com/fide-world-rapid-championship-2026-day-1-sarana-leads-open-4-way-tie-in-women/",
+     "published": "2026-12-26"
+    },
+    {
+     "name": "Sixteen schools meet in Istanbul: World Schools Team Championship 2026 Grand Final begins",
+     "url": "https://www.fide.com/sixteen-schools-meet-in-istanbul-world-schools-team-championship-2026-grand-final-begins/",
+     "published": "2026-12-26"
+    },
     {
      "name": "FIDE and Freedom Holding Corp. sign memorandum outlining €14 million in support for chess in 2027",
      "url": "https://www.fide.com/fide-and-freedom-holding-corp-sign-memorandum-outlining-e14-million-in-support-for-chess-in-2027/",
@@ -1712,16 +1714,6 @@
      "name": "Chess brings together refugee and host communities at the 2026 Kakuma and Kalobeyei End of Year Tournament",
      "url": "https://www.fide.com/chess-brings-together-refugee-and-host-communities-at-the-2026-kakuma-and-kalobeyei-end-of-year-tournament/",
      "published": "2026-12-18"
-    },
-    {
-     "name": "FIDE Statement on late entries for the World Rapid and Blitz Championships 2026 in Istanbul",
-     "url": "https://www.fide.com/fide-statement-on-late-entries-for-the-world-rapid-and-blitz-championships-2026-in-istanbul/",
-     "published": "2026-12-18"
-    },
-    {
-     "name": "Champions crowned in Cairo: 2026 FIDE World U7-17 Rapid and Blitz Championships wrap up",
-     "url": "https://www.fide.com/winners-crowned-at-fide-world-u7-17-rapid-and-blitz-championships/",
-     "published": "2026-12-15"
     }
    ]
   }
