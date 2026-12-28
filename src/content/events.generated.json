@@ -1,18 +1,10 @@
 {
- "generatedAt": "2026-12-27T01:10:49.098Z",
+ "generatedAt": "2026-12-28T01:56:52.070Z",
  "sources": {
   "ap": {
-   "checkedAt": "2026-12-27T01:10:49.098Z",
+   "checkedAt": "2026-12-28T01:56:52.070Z",
    "ok": true,
    "items": [
-    {
-     "name": "GANGADASARI AP STATE OPEN CHESS TOURNAMENT -2026 ( NANDYAL)",
-     "start": "2026-12-26",
-     "url": "https://apchess.org/event-details/details/all/1823",
-     "brochure": "https://apchess.org/assets/events/brochures/1796960318_4804.pdf",
-     "register": "https://apchess.org/event-details/register/all/1823",
-     "completed": false
-    },
     {
      "name": "FIRE CHESS SCHOOL AP CLASSICAL OPEN CHESS TOURNAMENT - 2027 (VIZIANAGARAM)",
      "start": "2027-01-09",
@@ -96,7 +88,7 @@
    ]
   },
   "aicf": {
-   "checkedAt": "2026-12-27T01:10:49.098Z",
+   "checkedAt": "2026-12-28T01:56:52.070Z",
    "ok": true,
    "items": [
     {
@@ -1556,7 +1548,7 @@
    ]
   },
   "ts": {
-   "checkedAt": "2026-12-27T01:10:49.098Z",
+   "checkedAt": "2026-12-28T01:56:52.070Z",
    "ok": true,
    "items": [
     {
@@ -1662,9 +1654,19 @@
    ]
   },
   "fide": {
-   "checkedAt": "2026-12-27T01:10:49.098Z",
+   "checkedAt": "2026-12-28T01:56:52.070Z",
    "ok": true,
    "items": [
+    {
+     "name": "FIDE World Rapid Championship 2026 Day 2: 15-year-old IM Khagan Ahmad leads the Open, Lagno dominates the Women",
+     "url": "https://www.fide.com/fide-world-rapid-championship-2026-day-2-15-year-old-im-khagan-ahmad-leads-the-open-lagno-dominates-the-women/",
+     "published": "2026-12-27"
+    },
+    {
+     "name": "WSTC Grand Final: Eight teams qualify for the quarterfinals",
+     "url": "https://www.fide.com/wstc-grand-final-eight-teams-qualify-for-the-quarterfinals/",
+     "published": "2026-12-27"
+    },
     {
      "name": "FIDE World Rapid Championship 2026 Day 1: Sarana leads Open, 4-way tie in Women",
      "url": "https://www.fide.com/fide-world-rapid-championship-2026-day-1-sarana-leads-open-4-way-tie-in-women/",
@@ -1704,16 +1706,6 @@
      "name": "FIDE Extraordinary General Assembly 2026: List of Member Federations having right to vote",
      "url": "https://www.fide.com/fide-extraordinary-general-assembly-2026-list-of-member-federations-having-right-to-vote-2/",
      "published": "2026-12-22"
-    },
-    {
-     "name": "FIDE Circuit 2026-27: Sindarov leads before the final competition of the year",
-     "url": "https://www.fide.com/fide-circuit-2026-27-sindarov-leads-before-the-final-competition-of-the-year/",
-     "published": "2026-12-22"
-    },
-    {
-     "name": "Chess brings together refugee and host communities at the 2026 Kakuma and Kalobeyei End of Year Tournament",
-     "url": "https://www.fide.com/chess-brings-together-refugee-and-host-communities-at-the-2026-kakuma-and-kalobeyei-end-of-year-tournament/",
-     "published": "2026-12-18"
     }
    ]
   }
