@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28T01:56:52.070Z",
+ "generatedAt": "2026-12-29T04:07:52.251Z",
  "sources": {
   "ap": {
-   "checkedAt": "2026-12-28T01:56:52.070Z",
+   "checkedAt": "2026-12-29T04:07:52.251Z",
    "ok": true,
    "items": [
     {
@@ -88,7 +88,7 @@
    ]
   },
   "aicf": {
-   "checkedAt": "2026-12-28T01:56:52.070Z",
+   "checkedAt": "2026-12-29T04:07:52.251Z",
    "ok": true,
    "items": [
     {
@@ -1383,11 +1383,37 @@
      "url": "https://aicf.in/all-events/"
     },
     {
+     "name": "Capa Chess Academy 8th International FIDE Rated Rapid Chess Tournament 2027",
+     "code": "515474",
+     "start": "2027-02-14",
+     "end": "2027-02-14",
+     "place": "Chennai",
+     "brochure": "https://aicf.in/wp-content/uploads/2026/12/Capa_Chess_Academy_Tournament_2027_Prospectus_under_2MB.pdf",
+     "url": "https://aicf.in/all-events/"
+    },
+    {
      "name": "National Rapid Chess Championship 27",
      "code": "515386",
      "start": "2027-02-19",
      "end": "2027-02-20",
      "place": "Tamil Nadu",
+     "brochure": "https://aicf.in/wp-content/uploads/2026/12/R-B.pdf",
+     "url": "https://aicf.in/all-events/"
+    },
+    {
+     "name": "1st Pravaha IM Norm International Round Robin Chess Tournament",
+     "code": "511853",
+     "start": "2027-02-20",
+     "end": "2027-02-28",
+     "place": "Telangana",
+     "url": "https://aicf.in/all-events/"
+    },
+    {
+     "name": "1st Pravaha GM Norm International Round Robin Chess Tournament",
+     "code": "511855",
+     "start": "2027-02-20",
+     "end": "2027-02-28",
+     "place": "Telangana",
      "url": "https://aicf.in/all-events/"
     },
     {
@@ -1396,6 +1422,7 @@
      "start": "2027-02-21",
      "end": "2027-02-21",
      "place": "Tamil Nadu",
+     "brochure": "https://aicf.in/wp-content/uploads/2026/12/R-B.pdf",
      "url": "https://aicf.in/all-events/"
     },
     {
@@ -1521,6 +1548,14 @@
      "url": "https://aicf.in/all-events/"
     },
     {
+     "name": "7th Late Venkatesh & Sumathi Shanbhag Memorial All India FIDE Rapid Rating Rolling Trophy Chess Tournament 2027",
+     "code": "506421",
+     "start": "2027-06-05",
+     "end": "2027-06-06",
+     "place": "Goa",
+     "url": "https://aicf.in/all-events/"
+    },
+    {
      "name": "Summer Cup Below 1800 International Fide Rating Chess Tournament 2027",
      "code": "506146",
      "start": "2027-06-18",
@@ -1548,7 +1583,7 @@
    ]
   },
   "ts": {
-   "checkedAt": "2026-12-28T01:56:52.070Z",
+   "checkedAt": "2026-12-29T04:07:52.251Z",
    "ok": true,
    "items": [
     {
@@ -1654,9 +1689,24 @@
    ]
   },
   "fide": {
-   "checkedAt": "2026-12-28T01:56:52.070Z",
+   "checkedAt": "2026-12-29T04:07:52.251Z",
    "ok": true,
    "items": [
+    {
+     "name": "FIDE World Rapid Championship 2026 Day 3: Pranav V and Lei Tingjie, new FIDE World Rapid champions",
+     "url": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/",
+     "published": "2026-12-28"
+    },
+    {
+     "name": "WSTC Grand Final: Kurchatov and Wisdom to play for the world title",
+     "url": "https://www.fide.com/wstc-grand-final-kurchatov-and-wisdom-to-play-for-the-world-title/",
+     "published": "2026-12-28"
+    },
+    {
+     "name": "Astana to host the 2030 FIDE Chess Olympiad",
+     "url": "https://www.fide.com/astana-to-host-the-2030-fide-chess-olympiad/",
+     "published": "2026-12-28"
+    },
     {
      "name": "FIDE World Rapid Championship 2026 Day 2: 15-year-old IM Khagan Ahmad leads the Open, Lagno dominates the Women",
      "url": "https://www.fide.com/fide-world-rapid-championship-2026-day-2-15-year-old-im-khagan-ahmad-leads-the-open-lagno-dominates-the-women/",
@@ -1691,21 +1741,6 @@
      "name": "North American Junior Championship 2026: Tani Adewumi and Sophie Li claim titles",
      "url": "https://www.fide.com/2026-north-american-junior-championship/",
      "published": "2026-12-24"
-    },
-    {
-     "name": "15th India National Schools Chess Championship breaks participation record",
-     "url": "https://www.fide.com/15th-india-national-schools-chess-championships-break-participation-record/",
-     "published": "2026-12-23"
-    },
-    {
-     "name": "Chennai, home of Viswanathan Anand, to host inaugural round of the Total Chess World Championship Tour in March 2027",
-     "url": "https://www.fide.com/chennai-home-of-viswanathan-anand-to-host-inaugural-round-of-total-chess-world-championship-tour-in-march-2027/",
-     "published": "2026-12-23"
-    },
-    {
-     "name": "FIDE Extraordinary General Assembly 2026: List of Member Federations having right to vote",
-     "url": "https://www.fide.com/fide-extraordinary-general-assembly-2026-list-of-member-federations-having-right-to-vote-2/",
-     "published": "2026-12-22"
     }
    ]
   }
