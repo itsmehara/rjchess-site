@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-29T04:07:52.251Z",
+ "generatedAt": "2026-12-30T02:25:30.843Z",
  "sources": {
   "ap": {
    "checkedAt": "2026-12-29T04:07:52.251Z",
-   "ok": true,
+   "ok": false,
    "items": [
     {
      "name": "FIRE CHESS SCHOOL AP CLASSICAL OPEN CHESS TOURNAMENT - 2027 (VIZIANAGARAM)",
@@ -85,10 +85,12 @@
      "url": "https://apchess.org/event-details/details/all/1794",
      "completed": true
     }
-   ]
+   ],
+   "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+   "failedAt": "2026-12-30T02:25:30.843Z"
   },
   "aicf": {
-   "checkedAt": "2026-12-29T04:07:52.251Z",
+   "checkedAt": "2026-12-30T02:25:30.843Z",
    "ok": true,
    "items": [
     {
@@ -98,15 +100,6 @@
      "end": "2026-11-15",
      "place": "Tamil Nadu",
      "brochure": "https://aicf.in/wp-content/uploads/2026/09/Prospectus_Sivakasi-Chess-Club-FIDE-Rated-Open-2026-1.pdf",
-     "url": "https://aicf.in/all-events/"
-    },
-    {
-     "name": "UNSTOPPABLE LBHM 2026 25th LBHM, All India Open FIDE Rating Chess Tournament In Loving Memory of Late Prakashji Kunte",
-     "code": "495836",
-     "start": "2026-11-10",
-     "end": "2026-11-14",
-     "place": "Pune , Maharashtra",
-     "brochure": "https://aicf.in/wp-content/uploads/2026/09/Revised_LBHM-UNSTOPPABLE-NOV-2026_1.9-mb.pdf",
      "url": "https://aicf.in/all-events/"
     },
     {
@@ -125,24 +118,6 @@
      "end": "2026-11-15",
      "place": "Chennai",
      "brochure": "https://aicf.in/wp-content/uploads/2026/08/ECA_Below1700_Nov2026.pdf",
-     "url": "https://aicf.in/all-events/"
-    },
-    {
-     "name": "24th BRDCA ALL INDIA OPEN FIDE RATED RAPID CHESS TOURNAMENT 2026",
-     "code": "504949",
-     "start": "2026-11-14",
-     "end": "2026-11-14",
-     "place": "Bangalore",
-     "brochure": "https://aicf.in/wp-content/uploads/2026/10/24TH-BRDCA-FIDE-RAPID-A-B.pdf",
-     "url": "https://aicf.in/all-events/"
-    },
-    {
-     "name": "UNSTOPPABLE LBHM 2026 27th Late Bharatbai Halkude Memorial, All India Open FIDE Blitz Rating Chess Tournament",
-     "code": "495841",
-     "start": "2026-11-14",
-     "end": "2026-11-14",
-     "place": "Pune, Maharashtra",
-     "brochure": "https://aicf.in/wp-content/uploads/2026/09/Revised_LBHM-UNSTOPPABLE-NOV-2026_1.9-mb.pdf",
      "url": "https://aicf.in/all-events/"
     },
     {
@@ -1167,6 +1142,7 @@
      "start": "2027-01-24",
      "end": "2027-01-24",
      "place": "Tamil Nadu",
+     "brochure": "https://aicf.in/wp-content/uploads/2026/12/1002980213.jpg",
      "url": "https://aicf.in/all-events/"
     },
     {
@@ -1434,6 +1410,14 @@
      "url": "https://aicf.in/all-events/"
     },
     {
+     "name": "RK Foundation & Sivakasi Chess Club Rapid Rating Tournament 2026",
+     "code": "514806",
+     "start": "2027-02-28",
+     "end": "2027-02-28",
+     "place": "Tamil Nadu",
+     "url": "https://aicf.in/all-events/"
+    },
+    {
      "name": "1st Pravinya All India FIDE Rapid Rating Open Chess Tournament, 2027",
      "code": "506264",
      "start": "2027-03-07",
@@ -1583,7 +1567,7 @@
    ]
   },
   "ts": {
-   "checkedAt": "2026-12-29T04:07:52.251Z",
+   "checkedAt": "2026-12-30T02:25:30.843Z",
    "ok": true,
    "items": [
     {
@@ -1689,9 +1673,24 @@
    ]
   },
   "fide": {
-   "checkedAt": "2026-12-29T04:07:52.251Z",
+   "checkedAt": "2026-12-30T02:25:30.843Z",
    "ok": true,
    "items": [
+    {
+     "name": "FIDE World Blitz Championship 2026 Day 1: Hans Niemann and Song Yuxin, surprise leaders",
+     "url": "https://www.fide.com/fide-world-blitz-championship-2026-day-1-hans-niemann-and-song-yuxin-surprise-leaders/",
+     "published": "2026-12-29"
+    },
+    {
+     "name": "Kurchatov School wins the World Schools Team Championship in Istanbul",
+     "url": "https://www.fide.com/kurchatov-school-wins-the-world-schools-team-championship-in-istanbul/",
+     "published": "2026-12-29"
+    },
+    {
+     "name": "FIDE Extraordinary General Assembly 2026: List of decisions",
+     "url": "https://www.fide.com/fide-extraordinary-general-assembly-2026-list-of-decisions/",
+     "published": "2026-12-29"
+    },
     {
      "name": "FIDE World Rapid Championship 2026 Day 3: Pranav V and Lei Tingjie, new FIDE World Rapid champions",
      "url": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/",
@@ -1726,21 +1725,6 @@
      "name": "Sixteen schools meet in Istanbul: World Schools Team Championship 2026 Grand Final begins",
      "url": "https://www.fide.com/sixteen-schools-meet-in-istanbul-world-schools-team-championship-2026-grand-final-begins/",
      "published": "2026-12-26"
-    },
-    {
-     "name": "FIDE and Freedom Holding Corp. sign memorandum outlining €14 million in support for chess in 2027",
-     "url": "https://www.fide.com/fide-and-freedom-holding-corp-sign-memorandum-outlining-e14-million-in-support-for-chess-in-2027/",
-     "published": "2026-12-25"
-    },
-    {
-     "name": "Timur Turlov and Enes Efendioğlu discuss World Rapid and Blitz Championships and the rise of Turkish chess",
-     "url": "https://www.fide.com/timur-turlov-and-enes-efendioglu-discuss-world-rapid-and-blitz-championships-and-the-rise-of-turkish-chess/",
-     "published": "2026-12-24"
-    },
-    {
-     "name": "North American Junior Championship 2026: Tani Adewumi and Sophie Li claim titles",
-     "url": "https://www.fide.com/2026-north-american-junior-championship/",
-     "published": "2026-12-24"
     }
    ]
   }
