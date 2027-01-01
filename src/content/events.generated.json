@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-31T02:08:49.519Z",
+ "generatedAt": "2027-01-01T02:26:16.839Z",
  "sources": {
   "ap": {
    "checkedAt": "2026-12-31T02:08:49.519Z",
-   "ok": true,
+   "ok": false,
    "items": [
     {
      "name": "FIRE CHESS SCHOOL AP CLASSICAL OPEN CHESS TOURNAMENT - 2027 (VIZIANAGARAM)",
@@ -85,11 +85,13 @@
      "url": "https://apchess.org/event-details/details/all/1794",
      "completed": true
     }
-   ]
+   ],
+   "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+   "failedAt": "2027-01-01T02:26:16.839Z"
   },
   "aicf": {
    "checkedAt": "2026-12-31T02:08:49.519Z",
-   "ok": true,
+   "ok": false,
    "items": [
     {
      "name": "Late Shri Vasudeva V Dempo FIDE Rating Chess Tournament 2026",
@@ -1517,11 +1519,13 @@
      "place": "Karnataka",
      "url": "https://aicf.in/all-events/"
     }
-   ]
+   ],
+   "error": "fetch failed",
+   "failedAt": "2027-01-01T02:26:16.839Z"
   },
   "ts": {
-   "checkedAt": "2026-12-30T02:25:30.843Z",
-   "ok": false,
+   "checkedAt": "2027-01-01T02:26:16.839Z",
+   "ok": true,
    "items": [
     {
      "name": "63rd TELANGANA STATE RANKING CHESS TOURNAMENT 2026",
@@ -1623,12 +1627,10 @@
      "url": "https://www.chesstelangana.com/event/1st-meridian-all-india-open-rapid-fide-rating-chess-tournament-2026/",
      "published": "2026-05-14"
     }
-   ],
-   "error": "fetch failed",
-   "failedAt": "2026-12-31T02:08:49.519Z"
+   ]
   },
   "fide": {
-   "checkedAt": "2026-12-31T02:08:49.519Z",
+   "checkedAt": "2027-01-01T02:26:16.839Z",
    "ok": true,
    "items": [
     {
