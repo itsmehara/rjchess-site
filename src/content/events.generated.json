@@ -1,9 +1,9 @@
 {
- "generatedAt": "2027-01-01T02:26:16.839Z",
+ "generatedAt": "2027-01-02T02:25:11.446Z",
  "sources": {
   "ap": {
-   "checkedAt": "2026-12-31T02:08:49.519Z",
-   "ok": false,
+   "checkedAt": "2027-01-02T02:25:11.446Z",
+   "ok": true,
    "items": [
     {
      "name": "FIRE CHESS SCHOOL AP CLASSICAL OPEN CHESS TOURNAMENT - 2027 (VIZIANAGARAM)",
@@ -11,6 +11,42 @@
      "url": "https://apchess.org/event-details/details/all/1826",
      "brochure": "https://apchess.org/assets/events/brochures/1796462080_7635.jpg",
      "register": "https://apchess.org/signin",
+     "completed": false
+    },
+    {
+     "name": "NTR MEMORIAL ALL INDIA OPEN FIDE RAPID RATING CHESS TOURNAMENT - 2027 (VIJAYAWADA)",
+     "start": "2027-01-18",
+     "url": "https://apchess.org/event-details/details/all/1834",
+     "register": "https://apchess.org/event-details/register/all/1834",
+     "completed": false
+    },
+    {
+     "name": "MIND MASTERS CHESS ACADEMY AP STATE OPEN TOURNAMENT 2027 (VISAKHAPATNAM)",
+     "start": "2027-01-24",
+     "url": "https://apchess.org/event-details/details/all/1836",
+     "register": "https://apchess.org/signin",
+     "completed": false
+    },
+    {
+     "name": "1ST SHYN STATE OPEN CHESS TOURNAMENT -2027 (VIJAYAWADA)",
+     "start": "2027-01-26",
+     "url": "https://apchess.org/event-details/details/all/1835",
+     "register": "https://apchess.org/signin",
+     "completed": false
+    },
+    {
+     "name": "AP STATE CHESS TOURNAMENT- 2027 ( TIRUPATI)",
+     "start": "2027-01-31",
+     "url": "https://apchess.org/event-details/details/all/1838",
+     "brochure": "https://apchess.org/assets/events/brochures/1798846489_6743.jpg",
+     "register": "https://apchess.org/signin",
+     "completed": false
+    },
+    {
+     "name": "DUVVURI BALAKRISHNA MURTHY 4 TH MEMORIAL AP STATE OPEN CHESS TOURNAMENT- 2027 (ANAKAPALLI)",
+     "start": "2027-02-21",
+     "url": "https://apchess.org/event-details/details/all/1837",
+     "register": "https://apchess.org/event-details/register/all/1837",
      "completed": false
     },
     {
@@ -85,13 +121,11 @@
      "url": "https://apchess.org/event-details/details/all/1794",
      "completed": true
     }
-   ],
-   "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-   "failedAt": "2027-01-01T02:26:16.839Z"
+   ]
   },
   "aicf": {
-   "checkedAt": "2026-12-31T02:08:49.519Z",
-   "ok": false,
+   "checkedAt": "2027-01-02T02:25:11.446Z",
+   "ok": true,
    "items": [
     {
      "name": "Late Shri Vasudeva V Dempo FIDE Rating Chess Tournament 2026",
@@ -517,6 +551,22 @@
      "url": "https://aicf.in/all-events/"
     },
     {
+     "name": "Bihar State Rapid Rating Chess Championship-2026",
+     "code": "511143",
+     "start": "2026-12-12",
+     "end": "2026-12-13",
+     "place": "Bihar",
+     "url": "https://aicf.in/all-events/"
+    },
+    {
+     "name": "Bihar State Blitz Rating Chess Championship-2026",
+     "code": "511144",
+     "start": "2026-12-13",
+     "end": "2026-12-13",
+     "place": "Bihar",
+     "url": "https://aicf.in/all-events/"
+    },
+    {
      "name": "1st late Shriram Kute Guruji Memorial All India Open Fide Rating Rapid Chess Tournament",
      "code": "504550",
      "start": "2026-12-13",
@@ -855,6 +905,14 @@
      "url": "https://aicf.in/all-events/"
     },
     {
+     "name": "BIHAR STATE AMATEURE FIDE RATING CHESS CHAMPIONSHIP 26-27",
+     "code": "516668",
+     "start": "2027-01-07",
+     "end": "2027-01-10",
+     "place": "Bihar",
+     "url": "https://aicf.in/all-events/"
+    },
+    {
      "name": "TATA STEEL CHESS INDIA – Blitz 2027",
      "code": "505930",
      "start": "2027-01-09",
@@ -880,28 +938,12 @@
      "url": "https://aicf.in/all-events/"
     },
     {
-     "name": "1st Late Bharatji Budhmalji Kunkulol Memorial Rapid Chess tournament 2026",
-     "code": "484619",
-     "start": "2027-01-09",
-     "end": "2027-01-10",
-     "place": "Maharashtra",
-     "url": "https://aicf.in/all-events/"
-    },
-    {
      "name": "25th BRDCA All India open FIDE rated Rapid Chess Tournament 2027",
      "code": "514263",
      "start": "2027-01-10",
      "end": "2027-01-10",
      "place": "Karnataka",
      "brochure": "https://aicf.in/wp-content/uploads/2026/12/25TH-BRDCA-FIDE-RAPID-a-1.pdf",
-     "url": "https://aicf.in/all-events/"
-    },
-    {
-     "name": "2nd Late Bharatji Budhmalji Kunkulol Memorial Blitz Chess tournament 2026",
-     "code": "484620",
-     "start": "2027-01-10",
-     "end": "2027-01-10",
-     "place": "Maharashtra",
      "url": "https://aicf.in/all-events/"
     },
     {
@@ -1021,6 +1063,15 @@
      "url": "https://aicf.in/all-events/"
     },
     {
+     "name": "NTR 30th Memorial Dannes Chess Academy All India Open Rapid Chess Tournament 2027 : 516027",
+     "code": "516027",
+     "start": "2027-01-18",
+     "end": "2027-01-18",
+     "place": "VIjayawada,",
+     "brochure": "https://aicf.in/wp-content/uploads/2027/01/NTR-30th-Memorial-Chess-Tournament-Poster_Marron-copy.pdf",
+     "url": "https://aicf.in/all-events/"
+    },
+    {
      "name": "22nd Delhi International Open Grandmasters Chess Tournament – 2027 (Category ‘A’)",
      "code": "484271",
      "start": "2027-01-21",
@@ -1074,6 +1125,14 @@
      "url": "https://aicf.in/all-events/"
     },
     {
+     "name": "Punjab State Rapid & Blitz Chess Championship 2026-2027",
+     "code": "517859/5178560",
+     "start": "2027-01-23",
+     "end": "2027-01-24",
+     "place": "Punjab",
+     "url": "https://aicf.in/all-events/"
+    },
+    {
      "name": "The Heritage School Chaturanga Blitz Rating 2027",
      "code": "511500",
      "start": "2027-01-24",
@@ -1107,6 +1166,14 @@
      "end": "2027-01-24",
      "place": "Karnataka",
      "brochure": "https://aicf.in/wp-content/uploads/2026/10/1st-pixel-brochure-final.pdf",
+     "url": "https://aicf.in/all-events/"
+    },
+    {
+     "name": "G H Raisoni Memorial Kolhapur International FIDE Rapid Rating Chess Tournament",
+     "code": "518630",
+     "start": "2027-01-24",
+     "end": "2027-01-24",
+     "place": "Maharashtra",
      "url": "https://aicf.in/all-events/"
     },
     {
@@ -1222,6 +1289,15 @@
      "start": "2027-02-06",
      "end": "2027-02-07",
      "place": "Tamil Nadu",
+     "url": "https://aicf.in/all-events/"
+    },
+    {
+     "name": "1st SBCT Amravati International Open FIDE Rapid Rating Chess Tournament 2027",
+     "code": "517802",
+     "start": "2027-02-07",
+     "end": "2027-02-07",
+     "place": "Maharashtra",
+     "brochure": "https://aicf.in/wp-content/uploads/2026/12/1st-SBCT-Rapid-Rated-1.pdf",
      "url": "https://aicf.in/all-events/"
     },
     {
@@ -1357,6 +1433,14 @@
      "url": "https://aicf.in/all-events/"
     },
     {
+     "name": "SINGH’S GAMBIT” 3rd International Fide Rated Open Chess Tournament",
+     "code": "518108",
+     "start": "2027-02-25",
+     "end": "2027-02-28",
+     "place": "Maharashtra",
+     "url": "https://aicf.in/all-events/"
+    },
+    {
      "name": "DRAGON CHESS ACADEMY 2ND INTERNATIONAL BELOW 1750 FIDE CHESS TOURNAMENT",
      "code": "503298",
      "start": "2027-02-26",
@@ -1406,6 +1490,14 @@
      "url": "https://aicf.in/all-events/"
     },
     {
+     "name": "3rd HDCA All India Open FIDE Rapid Rating Chess Tournament 2027",
+     "code": "516691",
+     "start": "3037-03-26",
+     "place": "Hazaribag , Jharkhand",
+     "brochure": "https://aicf.in/wp-content/uploads/2026/12/DocScanner-31-Dec-2026-10-38.pdf",
+     "url": "https://aicf.in/all-events/"
+    },
+    {
      "name": "2nd MAHARATHI INTERNATIONAL BELOW 1800 CLASSICAL FIDE RATED CHESS TOURNAMENT",
      "code": "471844",
      "start": "2027-03-26",
@@ -1428,6 +1520,33 @@
      "end": "2027-04-03",
      "place": "Udaipur",
      "brochure": "https://aicf.in/wp-content/uploads/2026/12/Revised-30-12-2026-8th-Holi-Cup-Open-Lakecity-2027.pdf",
+     "url": "https://aicf.in/all-events/"
+    },
+    {
+     "name": "32nd Sri Narayana Guru Trophy International FIDE Rated Classical Chess Tournaments",
+     "code": "506252",
+     "start": "2027-03-31",
+     "end": "2027-04-05",
+     "place": "Karnataka",
+     "brochure": "https://aicf.in/wp-content/uploads/2026/12/SNG-International-Uthsav-Final.pdf",
+     "url": "https://aicf.in/all-events/"
+    },
+    {
+     "name": "33rd Sri Narayana Guru Trophy International Fide Rated Rapid Chess Tournament 2027",
+     "code": "506254",
+     "start": "2027-04-03",
+     "end": "2027-04-04",
+     "place": "Karnataka",
+     "brochure": "https://aicf.in/wp-content/uploads/2026/12/SNG-International-Uthsav-Final.pdf",
+     "url": "https://aicf.in/all-events/"
+    },
+    {
+     "name": "Sri Narayana Guru Trophy International Blitz Chess Tournament",
+     "code": "506253",
+     "start": "2027-04-04",
+     "end": "2027-04-04",
+     "place": "Karnataka",
+     "brochure": "https://aicf.in/wp-content/uploads/2026/12/SNG-International-Uthsav-Final.pdf",
      "url": "https://aicf.in/all-events/"
     },
     {
@@ -1504,6 +1623,14 @@
      "url": "https://aicf.in/all-events/"
     },
     {
+     "name": "35th Sri Narayana Guru Trophy International FIDE Rated Below 1700 Chess Tournament",
+     "code": "514992",
+     "start": "2027-06-25",
+     "end": "2027-06-27",
+     "place": "",
+     "url": "https://aicf.in/all-events/"
+    },
+    {
      "name": "th Ayodhana International Fide Rating Chess Tournament,2027",
      "code": "487637",
      "start": "2027-07-07",
@@ -1519,12 +1646,10 @@
      "place": "Karnataka",
      "url": "https://aicf.in/all-events/"
     }
-   ],
-   "error": "fetch failed",
-   "failedAt": "2027-01-01T02:26:16.839Z"
+   ]
   },
   "ts": {
-   "checkedAt": "2027-01-01T02:26:16.839Z",
+   "checkedAt": "2027-01-02T02:25:11.446Z",
    "ok": true,
    "items": [
     {
@@ -1630,9 +1755,19 @@
    ]
   },
   "fide": {
-   "checkedAt": "2027-01-01T02:26:16.839Z",
+   "checkedAt": "2027-01-02T02:25:11.446Z",
    "ok": true,
    "items": [
+    {
+     "name": "FIDE January 2027 rating list published",
+     "url": "https://www.fide.com/fide-january-2027-rating-list-published/",
+     "published": "2027-01-01"
+    },
+    {
+     "name": "11-year-old Nathaniel Manyeki and Elizabeth Cassidy crowned 2026 Kenya National Chess Champions",
+     "url": "https://www.fide.com/11-year-old-nathaniel-manyeki-and-elizabeth-cassidy-crowned-2026-kenya-national-chess-champions/",
+     "published": "2027-01-01"
+    },
     {
      "name": "FIDE World Blitz Championship 2026: Magnus Carlsen makes it ten as Bodhana Sivanandan reaches the Women’s World Blitz final at just 11",
      "url": "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/",
@@ -1672,16 +1807,6 @@
      "name": "Astana to host the 2030 FIDE Chess Olympiad",
      "url": "https://www.fide.com/astana-to-host-the-2030-fide-chess-olympiad/",
      "published": "2026-12-28"
-    },
-    {
-     "name": "FIDE World Rapid Championship 2026 Day 2: 15-year-old IM Khagan Ahmad leads the Open, Lagno dominates the Women",
-     "url": "https://www.fide.com/fide-world-rapid-championship-2026-day-2-15-year-old-im-khagan-ahmad-leads-the-open-lagno-dominates-the-women/",
-     "published": "2026-12-27"
-    },
-    {
-     "name": "WSTC Grand Final: Eight teams qualify for the quarterfinals",
-     "url": "https://www.fide.com/wstc-grand-final-eight-teams-qualify-for-the-quarterfinals/",
-     "published": "2026-12-27"
     }
    ]
   }
